@@ -1,6 +1,6 @@
 """Сборка финансовой модели finmodel.xlsx (все расчёты — формулами Excel).
 
-Запуск: python3 model/build_model.py && python3 <xlsx-skill>/scripts/recalc.py model/finmodel.xlsx
+Запуск: python3 model/build_model.py && python3 model/recalc.py model/finmodel.xlsx
 Синие — вводимые допущения, чёрные — формулы, зелёные — ссылки на другие листы.
 """
 import json
