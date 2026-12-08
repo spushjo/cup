@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<title>К-01 Структурная схема автоматизации</title>
+<defs>
+<style>
+ .txt { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+ .thick { stroke: #111; stroke-width: 2.2; fill: none; }
+ .wall { stroke: #111; stroke-width: 1.4; fill: url(#h_ins); }
+ .wallsolid { stroke: #111; stroke-width: 1.4; fill: #d9d9d9; }
+ .thin { stroke: #111; stroke-width: 0.8; fill: none; }
+ .hair { stroke: #555; stroke-width: 0.5; fill: none; }
+ .dash { stroke: #111; stroke-width: 0.8; fill: none; stroke-dasharray: 6 3; }
+ .axis { stroke: #b00; stroke-width: 0.6; fill: none; stroke-dasharray: 14 3 2 3; }
+ .dim { stroke: #333; stroke-width: 0.6; fill: none; }
+ .equip { stroke: #0a4d8c; stroke-width: 1.0; fill: #e7f0fa; }
+ .equipline { stroke: #0a4d8c; stroke-width: 1.2; fill: none; }
+ .heat { stroke: #b03000; stroke-width: 1.0; fill: #fde3d6; }
+ .slat { stroke: #555; stroke-width: 0.8; fill: url(#h_slat); }
+ .ins { stroke: #333; stroke-width: 0.6; fill: url(#h_ins); }
+ .wood { stroke: #6b3d12; stroke-width: 0.8; fill: #f3dfc2; }
+ .steel { stroke: #333; stroke-width: 0.8; fill: #9aa3ab; }
+ .ground { stroke: none; fill: url(#h_ground); }
+ .film { stroke: #0a7a2a; stroke-width: 1.2; fill: none; stroke-dasharray: 4 2; }
+ .mesh { stroke: #555; stroke-width: 1.0; fill: none; stroke-dasharray: 1 2; }
+ .air_w { stroke: #1565c0; stroke-width: 1.6; fill: none; }
+ .air_s { stroke: #e65100; stroke-width: 1.6; fill: none; stroke-dasharray: 7 3; }
+ .wire { stroke: #111; stroke-width: 1.0; fill: none; }
+ .bus { stroke: #6a1b9a; stroke-width: 1.6; fill: none; }
+ .box { stroke: #111; stroke-width: 1.0; fill: #fff; }
+ .boxg { stroke: #111; stroke-width: 1.0; fill: #f1f1f1; }
+ .stage1 { stroke: #111; stroke-width: 1.2; fill: #cfe3cf; }
+ .stage2 { stroke: #111; stroke-width: 1.2; fill: #fff0c2; }
+ .stage4 { stroke: #111; stroke-width: 1.2; fill: #f4d6d6; }
+ .pile89 { stroke: #111; stroke-width: 1; fill: #fff; }
+ .pile108 { stroke: #111; stroke-width: 1; fill: #111; }
+</style>
+<pattern id="h_ins" width="10" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,3 Q2.5,0 5,3 T10,3" stroke="#999" stroke-width="0.6" fill="none"/></pattern>
+<pattern id="h_slat" width="6" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,0 L0,6 M3,0 L3,6" stroke="#999" stroke-width="0.6"/></pattern>
+<pattern id="h_ground" width="8" height="8" patternUnits="userSpaceOnUse">
+ <path d="M0,8 L8,0" stroke="#8a6d3b" stroke-width="0.7"/></pattern>
+<marker id="arr_air_w" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1565c0"/></marker>
+<marker id="arr_air_s" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e65100"/></marker>
+<marker id="arr_thin" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker>
+<marker id="arr_wire" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#111"/></marker>
+<marker id="arr_bus" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#6a1b9a"/></marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1131" fill="#fff"/>
+<rect x="40.0" y="15.0" width="1545.0" height="1101.0" class="thick" />
+<rect x="945.0" y="1006.0" width="640.0" height="110.0" class="thick" />
+<line x1="945.0" y1="1036.0" x2="1585.0" y2="1036.0" class="thin" />
+<line x1="945.0" y1="1068.0" x2="1585.0" y2="1068.0" class="thin" />
+<line x1="1415.0" y1="1036.0" x2="1415.0" y2="1116.0" class="thin" />
+<line x1="1505.0" y1="1036.0" x2="1505.0" y2="1116.0" class="thin" />
+<text x="953.0" y="1026.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Модульный автономный курятник 100→400 несушек (ЛПХ). Эскизная документация</text>
+<text x="953.0" y="1057.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">К-01. Структурная схема автоматизации и связи</text>
+<text x="953.0" y="1086.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Без масштаба. Таблица входов-выходов — док. 04</text>
+<text x="953.0" y="1103.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Не является проектной документацией по ГОСТ Р 21.101. Несущие конструкции и электроустановка —</text>
+<text x="953.0" y="1114.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">проверка и подпись специалистов с допуском (см. док. 01 и 09).</text>
+<text x="1423.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Стадия</text>
+<text x="1460.0" y="1086.0" font-size="12" text-anchor="middle" font-weight="normal" class="txt">Эскиз</text>
+<text x="1513.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Лист</text>
+<text x="1545.0" y="1091.0" font-size="16" text-anchor="middle" font-weight="bold" class="txt">7</text>
+<text x="1423.0" y="1109.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">08.12.2026</text>
+<rect x="60.0" y="60.0" width="300.0" height="110.0" class="boxg" />
+<text x="210.0" y="77.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">Интернет (не обязателен)</text>
+<text x="68.0" y="94.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Telegram-бот: тревоги, сводка 2 раза/сут</text>
+<text x="68.0" y="107.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">WireGuard VPN → веб-интерфейс WB8</text>
+<text x="68.0" y="120.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Резервная копия конфигурации и журналов</text>
+<text x="68.0" y="133.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">(нет интернета — всё работает локально)</text>
+<rect x="420.0" y="60.0" width="260.0" height="110.0" class="box" />
+<text x="550.0" y="77.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">Роутер LTE/Wi-Fi</text>
+<text x="428.0" y="94.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">от сети дома или LTE-модем</text>
+<text x="428.0" y="107.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">питание 24 В от ИБП</text>
+<text x="428.0" y="120.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">без проброса портов наружу</text>
+<line x1="360.0" y1="115.0" x2="420.0" y2="115.0" class="wire" />
+<rect x="760.0" y="60.0" width="330.0" height="110.0" class="boxg" />
+<text x="925.0" y="77.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">Телефон владельца</text>
+<text x="768.0" y="94.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Telegram, веб-панель через VPN</text>
+<text x="768.0" y="107.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">SMS/дозвон от GSM-сигнализации</text>
+<text x="768.0" y="120.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">(независимый канал)</text>
+<rect x="420.0" y="240.0" width="260.0" height="150.0" class="box" />
+<text x="550.0" y="257.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">Контроллер Wiren Board 8</text>
+<text x="428.0" y="274.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">wb-rules: регулирование, тревоги</text>
+<text x="428.0" y="287.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">журнал, графики (wb-mqtt-db)</text>
+<text x="428.0" y="300.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">аппаратный watchdog</text>
+<text x="428.0" y="313.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">часы RTC с батареей</text>
+<text x="428.0" y="326.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">1-Wire, 2×RS-485, Ethernet, Wi-Fi</text>
+<text x="428.0" y="339.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">−40…+75 °C, в шкафу ШАУ (отсек +8)</text>
+<line x1="550.0" y1="170.0" x2="550.0" y2="240.0" class="wire" />
+<rect x="60.0" y="240.0" width="300.0" height="150.0" class="boxg" />
+<text x="210.0" y="257.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">Питание 24 В DC (ИБП)</text>
+<text x="68.0" y="274.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Mean Well DRC-60B + 2×АКБ 12 В 26 А·ч</text>
+<text x="68.0" y="287.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">автономия ≈ 19 ч: WB8, модули,</text>
+<text x="68.0" y="300.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">датчики, роутер, приводы клапанов</text>
+<text x="68.0" y="313.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">сигнал «сеть пропала» → вход WB8</text>
+<text x="68.0" y="326.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">нагреватели и вентиляторы — от 230 В</text>
+<text x="68.0" y="339.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">(при отключении не работают)</text>
+<line x1="360.0" y1="315.0" x2="420.0" y2="315.0" class="wire" stroke-width="2"/>
+<rect x="760.0" y="240.0" width="330.0" height="150.0" class="box" />
+<text x="925.0" y="257.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">GSM-сигнализация (независимая)</text>
+<text x="768.0" y="274.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Кситал GSM-4Т или аналог, свой АКБ</text>
+<text x="768.0" y="287.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">вход 1: «нет сети» (питание до АВР)</text>
+<text x="768.0" y="300.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">вход 2: реле «Всё в норме» WB (K4 общ.)</text>
+<text x="768.0" y="313.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">датчик t в птичнике М1:</text>
+<text x="768.0" y="326.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">тревога &lt; +3 °C и &gt; +32 °C</text>
+<text x="768.0" y="339.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">→ SMS + дозвон до 10 номеров</text>
+<line x1="925.0" y1="240.0" x2="925.0" y2="170.0" class="wire" stroke-dasharray="4 3"/>
+<text x="935.0" y="210.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">GSM</text>
+<line x1="680.0" y1="330.0" x2="760.0" y2="330.0" class="wire" marker-end="url(#arr_wire)"/>
+<text x="690.0" y="322.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K4 «норма»</text>
+<line x1="80.0" y1="450.0" x2="1520.0" y2="450.0" class="bus" />
+<text x="80.0" y="442.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">Шина RS-485 №1, Modbus RTU 9600, шлейф вдоль коридора (кабель витая пара в экране + 24 В), терминатор 120 Ом на конце</text>
+<line x1="550.0" y1="390.0" x2="550.0" y2="450.0" class="bus" />
+<line x1="195.0" y1="450.0" x2="195.0" y2="490.0" class="bus" />
+<rect x="90.0" y="490.0" width="220.0" height="120.0" class="box" />
+<text x="200.0" y="507.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">Общий WB-MR6C</text>
+<text x="98.0" y="524.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">адр. 10</text>
+<text x="98.0" y="537.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K1 нагреватель отсека</text>
+<text x="98.0" y="550.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K2 нагреватель коридора</text>
+<text x="98.0" y="563.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K3 клапаны промывки (все)</text>
+<text x="98.0" y="576.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K4 реле «норма» → GSM</text>
+<text x="98.0" y="589.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K5 блокировка водонагревателя</text>
+<text x="98.0" y="602.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K6 резерв; K1/K2 ∥ ТР +5/+2 °C</text>
+<line x1="435.0" y1="450.0" x2="435.0" y2="490.0" class="bus" />
+<rect x="330.0" y="490.0" width="220.0" height="120.0" class="box" />
+<text x="440.0" y="507.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">WB-MCM8</text>
+<text x="338.0" y="524.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">адр. 11</text>
+<text x="338.0" y="537.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">1 счётчик воды общий</text>
+<text x="338.0" y="550.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">2–5 счётчики воды М1–М4</text>
+<text x="338.0" y="563.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">6 шлейф тепл. извещателей</text>
+<text x="338.0" y="576.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">7 «нет 230 В на ЩГП» (AC OK)</text>
+<text x="338.0" y="589.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">8 геркон наружной двери</text>
+<line x1="675.0" y1="450.0" x2="675.0" y2="490.0" class="bus" />
+<rect x="570.0" y="490.0" width="220.0" height="120.0" class="box" />
+<text x="680.0" y="507.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">WB-MR6C М1</text>
+<text x="578.0" y="524.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">адр. 21 (М2 — 22…)</text>
+<text x="578.0" y="537.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K1 нагреватель А (∥ ТР-А +5 °C)</text>
+<text x="578.0" y="550.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K2 нагреватель Б (∥ ТР-Б +3 °C)</text>
+<text x="578.0" y="563.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K3 → реле KV: EC от AO / потенц.</text>
+<text x="578.0" y="576.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K4 летний вент. 1 (∥ ТО +27 °C)</text>
+<text x="578.0" y="589.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K5 летний вент. 2</text>
+<text x="578.0" y="602.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">K6 решётка: вкл. = закрыта</text>
+<line x1="915.0" y1="450.0" x2="915.0" y2="490.0" class="bus" />
+<rect x="810.0" y="490.0" width="220.0" height="120.0" class="box" />
+<text x="920.0" y="507.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">WB-MSW v.4 М1</text>
+<text x="818.0" y="524.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">адр. 31 (М2 — 32…)</text>
+<text x="818.0" y="537.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">t, RH, CO₂ (NDIR)</text>
+<text x="818.0" y="550.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">освещённость, шум</text>
+<text x="818.0" y="563.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">h 1,5 м, в кожухе с сеткой</text>
+<text x="818.0" y="576.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">калибровка CO₂ — ручная</text>
+<text x="818.0" y="589.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">раз в год по улице</text>
+<line x1="1155.0" y1="450.0" x2="1155.0" y2="490.0" class="bus" />
+<rect x="1050.0" y="490.0" width="220.0" height="120.0" class="box" />
+<text x="1160.0" y="507.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">WB-MAO4 (М1+М2)</text>
+<text x="1058.0" y="524.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">адр. 41</text>
+<text x="1058.0" y="537.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">AO1 EC-вент. М1 0–10 В</text>
+<text x="1058.0" y="550.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">AO2 EC-вент. М2 0–10 В</text>
+<text x="1058.0" y="563.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">AO3, AO4 резерв</text>
+<line x1="1395.0" y1="450.0" x2="1395.0" y2="490.0" class="bus" />
+<rect x="1290.0" y="490.0" width="220.0" height="120.0" class="box" />
+<text x="1400.0" y="507.0" font-size="11.5" text-anchor="middle" font-weight="bold" class="txt">WB-LED (М1+М2)</text>
+<text x="1298.0" y="524.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">адр. 51</text>
+<text x="1298.0" y="537.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">CH1 свет М1 24 В ШИМ</text>
+<text x="1298.0" y="550.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">CH2 свет М2 24 В ШИМ</text>
+<text x="1298.0" y="563.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">16 ч, рассвет/закат 15 мин</text>
+<text x="1298.0" y="576.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">БП 24 В 60 Вт (не ИБП)</text>
+<text x="1050.0" y="635.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Для М3–М4: второй WB-MAO4 (адр. 42) и WB-LED (адр. 52)</text>
+<line x1="80.0" y1="690.0" x2="900.0" y2="690.0" class="wire" stroke-dasharray="6 3"/>
+<polyline points="420.0,380.0 392.0,380.0 392.0,470.0 66.0,470.0 66.0,690.0 80.0,690.0" class="wire" fill="none" stroke-dasharray="6 3"/>
+<text x="80.0" y="682.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">1-Wire (DS18B20 в гильзах)</text>
+<line x1="110.0" y1="690.0" x2="110.0" y2="715.0" class="wire" />
+<circle cx="110.0" cy="722.0" r="7.0" class="box" />
+<text x="122.0" y="726.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">улица (север, в тени)</text>
+<line x1="270.0" y1="690.0" x2="270.0" y2="715.0" class="wire" />
+<circle cx="270.0" cy="722.0" r="7.0" class="box" />
+<text x="282.0" y="726.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">коридор</text>
+<line x1="430.0" y1="690.0" x2="430.0" y2="715.0" class="wire" />
+<circle cx="430.0" cy="722.0" r="7.0" class="box" />
+<text x="442.0" y="726.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">отсек / яйцесклад</text>
+<line x1="590.0" y1="690.0" x2="590.0" y2="715.0" class="wire" />
+<circle cx="590.0" cy="722.0" r="7.0" class="box" />
+<text x="602.0" y="726.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">ввод воды (короб)</text>
+<line x1="750.0" y1="690.0" x2="750.0" y2="715.0" class="wire" />
+<circle cx="750.0" cy="722.0" r="7.0" class="box" />
+<text x="762.0" y="726.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">чердак (контроль)</text>
+<text x="60.0" y="770.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Ключевые принципы (подробно — док. 04)</text>
+<text x="60.0" y="790.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">1. Без интернета ничего не меняется: регулирование, журнал и тревоги по GSM работают локально. Интернет даёт только Telegram и удалённый доступ.</text>
+<text x="60.0" y="805.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">2. Отказоустойчивость по умолчанию: при отказе контроллера реле разомкнуты; нагреватели — от термостатов +5/+3 °C, EC — на потенциометре,</text>
+<text x="60.0" y="820.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">   решётка открыта пружиной, летний вентилятор 1 — от термостата +27 °C, шахта открыта всегда; реле K4 «норма» размыкается → SMS.</text>
+<text x="60.0" y="835.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">3. WB-MR6C — «безопасное состояние» при потере опроса Modbus &gt; 60 с; kur-watchdog.sh при зависании wb-rules останавливает опрос (док. 04, 06).</text>
+<text x="60.0" y="850.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">4. Датчики дублированы по смыслу: t птичника — WB-MSW + датчик GSM; отказ датчика (нет данных &gt; 5 мин, скачок &gt; 5 °C/мин) — переход</text>
+<text x="60.0" y="865.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">   на резерв: ступень Б по t улицы, А — термостат +5 °C, EC 35 % (в тепло 100 %), лето — по t улицы, тревога «датчик».</text>
+<text x="60.0" y="880.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">5. Удалённый доступ — только через исходящий VPN (WireGuard) или облачный сервис производителя; веб-интерфейс WB8 не публикуется в интернет.</text>
+</svg>

@@ -1,0 +1,133 @@
+U: {'wall_ext': 0.226, 'ceiling': 0.214, 'floor': 0.278, 'partition': 1.8, 'door_ext': 1.5}
+Птица: {"5": {"total_W": 13.1, "sensible_W": 10.35, "vapour_g_day": 146.4, "co2_l_h": 2.42}, "10": {"total_W": 12.0, "sensible_W": 9.24, "vapour_g_day": 146.9, "co2_l_h": 2.22}, "14": {"total_W": 11.64, "sensible_W": 8.6, "vapour_g_day": 158.0, "co2_l_h": 2.15}, "20": {"total_W": 11.54, "sensible_W": 7.5, "vapour_g_day": 196.6, "co2_l_h": 2.13}, "30": {"total_W": 11.08, "sensible_W": 3.62, "vapour_g_day": 329.4, "co2_l_h": 2.05}}
+Мин. вентиляция при +10 внутри: {"0": {"moisture_m3h": 229.1, "co2_m3h": 106.7, "nh3_m3h": 76.1, "governing_m3h": 229.1}, "-10": {"moisture_m3h": 122.1, "co2_m3h": 106.7, "nh3_m3h": 76.1, "governing_m3h": 122.1}, "-25": {"moisture_m3h": 96.9, "co2_m3h": 106.7, "nh3_m3h": 76.1, "governing_m3h": 106.7}, "-32": {"moisture_m3h": 93.8, "co2_m3h": 106.7, "nh3_m3h": 76.1, "governing_m3h": 106.7}}
+{'kind': 'single', 't_out': -25.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 96.9, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 422, 'q_partition_W': 85, 'q_vent_W': 1305, 'q_birds_sensible_W': 811, 'heater_room_W': 1001, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 48, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': -32.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 93.8, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 511, 'q_partition_W': 85, 'q_vent_W': 1566, 'q_birds_sensible_W': 811, 'heater_room_W': 1350, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 82, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': -35.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 93.0, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 549, 'q_partition_W': 85, 'q_vent_W': 1678, 'q_birds_sensible_W': 811, 'heater_room_W': 1500, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 97, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': -15, 't_in': 10.0, 'vent_m3h': 108.6, 'vent_basis': {'moisture_m3h': 108.6, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 108.6}, 'q_envelope_W': 296, 'q_partition_W': 84, 'q_vent_W': 948, 'q_birds_sensible_W': 811, 'heater_room_W': 516, 'surplus_W': 0, 't_corridor': 3.1, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': -5, 't_in': 10.0, 'vent_m3h': 150.5, 'vent_basis': {'moisture_m3h': 150.5, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 150.5}, 'q_envelope_W': 169, 'q_partition_W': 49, 'q_vent_W': 788, 'q_birds_sensible_W': 811, 'heater_room_W': 195, 'surplus_W': 0, 't_corridor': 6.0, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -25.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 96.9, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 312, 'q_partition_W': 85, 'q_vent_W': 1305, 'q_birds_sensible_W': 811, 'heater_room_W': 891, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 39, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -32.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 93.8, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 379, 'q_partition_W': 85, 'q_vent_W': 1566, 'q_birds_sensible_W': 811, 'heater_room_W': 1218, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 71, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -35.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 93.0, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 407, 'q_partition_W': 85, 'q_vent_W': 1678, 'q_birds_sensible_W': 811, 'heater_room_W': 1359, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 85, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -15, 't_in': 10.0, 'vent_m3h': 108.6, 'vent_basis': {'moisture_m3h': 108.6, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 108.6}, 'q_envelope_W': 217, 'q_partition_W': 80, 'q_vent_W': 948, 'q_birds_sensible_W': 811, 'heater_room_W': 434, 'surplus_W': 0, 't_corridor': 3.4, 'heater_corridor_W': 0, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -5, 't_in': 10.0, 'vent_m3h': 150.5, 'vent_basis': {'moisture_m3h': 150.5, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 150.5}, 'q_envelope_W': 122, 'q_partition_W': 46, 'q_vent_W': 788, 'q_birds_sensible_W': 811, 'heater_room_W': 146, 'surplus_W': 0, 't_corridor': 6.2, 'heater_corridor_W': 0, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'end', 't_out': -25.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 96.9, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 422, 'q_partition_W': 85, 'q_vent_W': 1305, 'q_birds_sensible_W': 811, 'heater_room_W': 1001, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 48, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'end', 't_out': -32.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 93.8, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 511, 'q_partition_W': 85, 'q_vent_W': 1566, 'q_birds_sensible_W': 811, 'heater_room_W': 1350, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 82, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'end', 't_out': -35.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 93.0, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 549, 'q_partition_W': 85, 'q_vent_W': 1678, 'q_birds_sensible_W': 811, 'heater_room_W': 1500, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 97, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'end', 't_out': -15, 't_in': 10.0, 'vent_m3h': 108.6, 'vent_basis': {'moisture_m3h': 108.6, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 108.6}, 'q_envelope_W': 296, 'q_partition_W': 84, 'q_vent_W': 948, 'q_birds_sensible_W': 811, 'heater_room_W': 516, 'surplus_W': 0, 't_corridor': 3.1, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'end', 't_out': -5, 't_in': 10.0, 'vent_m3h': 150.5, 'vent_basis': {'moisture_m3h': 150.5, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 150.5}, 'q_envelope_W': 169, 'q_partition_W': 49, 'q_vent_W': 788, 'q_birds_sensible_W': 811, 'heater_room_W': 195, 'surplus_W': 0, 't_corridor': 6.0, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+Оптимальная стратегия:
+{'kind': 'single', 't_out': -25.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 96.9, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 422, 'q_partition_W': 85, 'q_vent_W': 1305, 'q_birds_sensible_W': 811, 'heater_room_W': 1001, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 48, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': -15, 't_in': 10.0, 'vent_m3h': 108.6, 'vent_basis': {'moisture_m3h': 108.6, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 108.6}, 'q_envelope_W': 296, 'q_partition_W': 84, 'q_vent_W': 948, 'q_birds_sensible_W': 811, 'heater_room_W': 516, 'surplus_W': 0, 't_corridor': 3.1, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': -5, 't_in': 10.0, 'vent_m3h': 150.5, 'vent_basis': {'moisture_m3h': 150.5, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 150.5}, 'q_envelope_W': 169, 'q_partition_W': 49, 'q_vent_W': 788, 'q_birds_sensible_W': 811, 'heater_room_W': 195, 'surplus_W': 0, 't_corridor': 6.0, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': 0, 't_in': 11.5, 'vent_m3h': 184.5, 'vent_basis': {'moisture_m3h': 184.5, 'co2_m3h': 105.1, 'nh3_m3h': 76.1, 'governing_m3h': 184.5}, 'q_envelope_W': 125, 'q_partition_W': 37, 'q_vent_W': 741, 'q_birds_sensible_W': 786, 'heater_room_W': 117, 'surplus_W': 0, 't_corridor': 8.5, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'single', 't_out': 5, 't_in': 14.5, 'vent_m3h': 204.0, 'vent_basis': {'moisture_m3h': 204.0, 'co2_m3h': 103.3, 'nh3_m3h': 76.1, 'governing_m3h': 204.0}, 'q_envelope_W': 100, 'q_partition_W': 30, 'q_vent_W': 677, 'q_birds_sensible_W': 738, 'heater_room_W': 68, 'surplus_W': 0, 't_corridor': 12.1, 'heater_corridor_W': 0, 'ua_envelope_W_K': 12.7, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -25.0, 't_in': 10.0, 'vent_m3h': 106.7, 'vent_basis': {'moisture_m3h': 96.9, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 106.7}, 'q_envelope_W': 312, 'q_partition_W': 85, 'q_vent_W': 1305, 'q_birds_sensible_W': 811, 'heater_room_W': 891, 'surplus_W': 0, 't_corridor': 3.0, 'heater_corridor_W': 39, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -15, 't_in': 10.0, 'vent_m3h': 108.6, 'vent_basis': {'moisture_m3h': 108.6, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 108.6}, 'q_envelope_W': 217, 'q_partition_W': 80, 'q_vent_W': 948, 'q_birds_sensible_W': 811, 'heater_room_W': 434, 'surplus_W': 0, 't_corridor': 3.4, 'heater_corridor_W': 0, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': -5, 't_in': 10.0, 'vent_m3h': 150.5, 'vent_basis': {'moisture_m3h': 150.5, 'co2_m3h': 106.7, 'nh3_m3h': 76.1, 'governing_m3h': 150.5}, 'q_envelope_W': 122, 'q_partition_W': 46, 'q_vent_W': 788, 'q_birds_sensible_W': 811, 'heater_room_W': 146, 'surplus_W': 0, 't_corridor': 6.2, 'heater_corridor_W': 0, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': 0, 't_in': 12.0, 'vent_m3h': 173.2, 'vent_basis': {'moisture_m3h': 173.2, 'co2_m3h': 104.7, 'nh3_m3h': 76.1, 'governing_m3h': 173.2}, 'q_envelope_W': 94, 'q_partition_W': 36, 'q_vent_W': 726, 'q_birds_sensible_W': 777, 'heater_room_W': 78, 'surplus_W': 0, 't_corridor': 9.0, 'heater_corridor_W': 0, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+{'kind': 'middle', 't_out': 5, 't_in': 15.0, 'vent_m3h': 189.5, 'vent_basis': {'moisture_m3h': 189.5, 'co2_m3h': 103.1, 'nh3_m3h': 76.1, 'governing_m3h': 189.5}, 'q_envelope_W': 75, 'q_partition_W': 30, 'q_vent_W': 662, 'q_birds_sensible_W': 730, 'heater_room_W': 36, 'surplus_W': 0, 't_corridor': 12.5, 'heater_corridor_W': 0, 'ua_envelope_W_K': 9.5, 'ua_partition_W_K': 12.1}
+Чувствительность к уставке: {6: 770, 8: 772, 10: 800, 12: 923, 14: 1165, 16: 1522}
+Без отопления (t в птичнике при мин. вентиляции): {'single_-5': 7.4, 'single_-10': 5.2, 'single_-15': 2.8, 'single_-25': -2.6, 'middle_-5': 7.8, 'middle_-10': 5.8, 'middle_-15': 3.5, 'middle_-25': -1.9}
+Год single {'kwh_year': 1013, 'monthly_kwh': [287.5, 233.1, 105.2, 2.1, 0.0, 0.0, 0.0, 0.0, 0.0, 18.5, 131.7, 234.9], 'heater_hours': 3847, 'deficit_degree_hours_Kh': 65417, 'hours_below': {-15: 433, -20: 110, -25: 16, -30: 0}}
+Год middle {'kwh_year': 800, 'monthly_kwh': [236.8, 189.5, 75.6, 0.9, 0.0, 0.0, 0.0, 0.0, 0.0, 8.8, 98.4, 189.7], 'heater_hours': 3575, 'deficit_degree_hours_Kh': 63166, 'hours_below': {-15: 433, -20: 110, -25: 16, -30: 0}}
+Год end {'kwh_year': 1013, 'monthly_kwh': [287.5, 233.1, 105.2, 2.1, 0.0, 0.0, 0.0, 0.0, 0.0, 18.5, 131.7, 234.9], 'heater_hours': 3847, 'deficit_degree_hours_Kh': 65417, 'hours_below': {-15: 433, -20: 110, -25: 16, -30: 0}}
+Лето: {'t_out': 30.0, 't_in': 33.0, 'q_birds_W': 63, 'q_solar_W': 92, 'vent_norm_m3h': 1045, 'dt_at_norm_conservative_K': 1.57, 'installed_fans_m3h': 1800, 'vent_m3h': 205, 'vent_m3h_per_kg': 1.08, 'hen_total_W_at_tin': 10.52, 'hen_sensible_W_at_tin': 1.76, 'recommended_fan_m3h': 300}
+Глезер: {
+"design": {
+"t_inner_surface": 9.1,
+"dew_point_indoor": 4.8,
+"interfaces": [
+{
+"after_layer": "профлист/панель ПВХ внутр.",
+"t": 9.1,
+"p_vap": 524,
+"p_sat": 1157,
+"condensation": false
+},
+{
+"after_layer": "пароизоляция ПЭ 200 мкм (sd≈70 м)",
+"t": 9.1,
+"p_vap": 55,
+"p_sat": 1157,
+"condensation": false
+},
+{
+"after_layer": "минвата 150 мм",
+"t": -15.8,
+"p_vap": 54,
+"p_sat": 153,
+"condensation": false
+},
+{
+"after_layer": "минвата 50 мм",
+"t": -24.1,
+"p_vap": 54,
+"p_sat": 69,
+"condensation": false
+},
+{
+"after_layer": "ветрозащитная мембрана (sd 0,02 м)",
+"t": -24.1,
+"p_vap": 54,
+"p_sat": 69,
+"condensation": false
+}
+],
+"sd_total_m": 120.2
+},
+"stress_rh80": {
+"t_inner_surface": 12.8,
+"dew_point_indoor": 10.6,
+"interfaces": [
+{
+"after_layer": "профлист/панель ПВХ внутр.",
+"t": 12.8,
+"p_vap": 753,
+"p_sat": 1475,
+"condensation": false
+},
+{
+"after_layer": "пароизоляция ПЭ 200 мкм (sd≈70 м)",
+"t": 12.8,
+"p_vap": 21,
+"p_sat": 1474,
+"condensation": false
+},
+{
+"after_layer": "минвата 150 мм",
+"t": -22.1,
+"p_vap": 20,
+"p_sat": 84,
+"condensation": false
+},
+{
+"after_layer": "минвата 50 мм",
+"t": -33.8,
+"p_vap": 19,
+"p_sat": 26,
+"condensation": false
+},
+{
+"after_layer": "ветрозащитная мембрана (sd 0,02 м)",
+"t": -33.8,
+"p_vap": 19,
+"p_sat": 25,
+"condensation": false
+}
+],
+"sd_total_m": 120.2
+}
+}
+{'min_t': 7.7, 'first_t_below_0_h': None, 'first_t_below_5_h': None, 'co2_max': 7871, 'co2_5000_h': 1.1, 'rh_max': 1.0, 'rh_90_h': 0.3, 'corr_below_0_h': 12.3, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 7.7, 't_corr_end': -1.4, 'co2_end': 7871, 'scenario': 'outage', 't_out': -25.0, 'kind': 'single'}
+{'min_t': 3.6, 'first_t_below_0_h': None, 'first_t_below_5_h': 8.5, 'co2_max': 4500, 'co2_5000_h': None, 'rh_max': 1.0, 'rh_90_h': 1.7, 'corr_below_0_h': None, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 3.6, 't_corr_end': 3.2, 'co2_end': 4500, 'scenario': 'heater_fail', 't_out': -25.0, 'kind': 'single'}
+{'min_t': 10.0, 'first_t_below_0_h': None, 'first_t_below_5_h': None, 'co2_max': 7445, 'co2_5000_h': 1.1, 'rh_max': 1.0, 'rh_90_h': 0.3, 'corr_below_0_h': None, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 10.0, 't_corr_end': 3.1, 'co2_end': 7444, 'scenario': 'fan_fail', 't_out': -25.0, 'kind': 'single'}
+{'min_t': 10.0, 'first_t_below_0_h': None, 'first_t_below_5_h': None, 'co2_max': 6208, 'co2_5000_h': 1.1, 'rh_max': 1.0, 'rh_90_h': 0.3, 'corr_below_0_h': None, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 10.0, 't_corr_end': 3.0, 'co2_end': 2500, 'scenario': 'outage_gen', 't_out': -25.0, 'kind': 'single'}
+{'min_t': 2.3, 'first_t_below_0_h': None, 'first_t_below_5_h': 9.0, 'co2_max': 8343, 'co2_5000_h': 1.2, 'rh_max': 1.0, 'rh_90_h': 0.3, 'corr_below_0_h': 4.0, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 2.3, 't_corr_end': -8.1, 'co2_end': 8343, 'scenario': 'outage', 't_out': -35.0, 'kind': 'single'}
+{'min_t': -1.9, 'first_t_below_0_h': 10.4, 'first_t_below_5_h': 3.1, 'co2_max': 4501, 'co2_5000_h': None, 'rh_max': 1.0, 'rh_90_h': 1.2, 'corr_below_0_h': None, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': -1.9, 't_corr_end': 3.1, 'co2_end': 4500, 'scenario': 'heater_fail', 't_out': -35.0, 'kind': 'single'}
+{'min_t': 10.0, 'first_t_below_0_h': None, 'first_t_below_5_h': None, 'co2_max': 6709, 'co2_5000_h': 1.2, 'rh_max': 1.0, 'rh_90_h': 0.3, 'corr_below_0_h': None, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 10.0, 't_corr_end': 3.1, 'co2_end': 6709, 'scenario': 'fan_fail', 't_out': -35.0, 'kind': 'single'}
+{'min_t': 9.7, 'first_t_below_0_h': None, 'first_t_below_5_h': None, 'co2_max': 5885, 'co2_5000_h': 1.2, 'rh_max': 1.0, 'rh_90_h': 0.3, 'corr_below_0_h': None, 'max_t': 12.0, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 10.0, 't_corr_end': 3.2, 'co2_end': 2500, 'scenario': 'outage_gen', 't_out': -35.0, 'kind': 'single'}
+Лето, отключение при +30: {'min_t': 30.8, 'first_t_below_0_h': None, 'first_t_below_5_h': None, 'co2_max': 17944, 'co2_5000_h': 0.7, 'rh_max': 1.0, 'rh_90_h': 0.3, 'corr_below_0_h': None, 'max_t': 31.5, 'first_t_above_33_h': None, 'first_t_above_35_h': None, 't_end': 31.5, 't_corr_end': 25.1, 'co2_end': 17944, 'scenario': 'outage', 't_out': 30.0, 'kind': 'single'}
+Безопасное состояние зимой (t птичника): {'-25.0_ec55': 5.1, '-25.0_ec110': 4.8, '-32.0_ec55': 4.9, '-32.0_ec110': 3.1, '-35.0_ec55': 4.8, '-35.0_ec110': 3.1}
+Шахта, м³/ч: {0: 14.8, -10: 20.9, -25: 27.7, -35: 31.4}
+NH3: {'0.1_-25.0': {'vent_m3h': 106.7, 'heater_W': 1001}, '0.1_-35.0': {'vent_m3h': 106.7, 'heater_W': 1500}, '0.15_-25.0': {'vent_m3h': 114.2, 'heater_W': 1092}, '0.15_-35.0': {'vent_m3h': 114.2, 'heater_W': 1617}, '0.2_-25.0': {'vent_m3h': 152.2, 'heater_W': 1557}, '0.2_-35.0': {'vent_m3h': 152.2, 'heater_W': 2215}, '0.3_-25.0': {'vent_m3h': 228.3, 'heater_W': 2487}, '0.3_-35.0': {'vent_m3h': 228.3, 'heater_W': 3411}}

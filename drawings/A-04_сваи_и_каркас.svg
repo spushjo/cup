@@ -1,0 +1,367 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<title>А-04 Свайное поле и каркас</title>
+<defs>
+<style>
+ .txt { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+ .thick { stroke: #111; stroke-width: 2.2; fill: none; }
+ .wall { stroke: #111; stroke-width: 1.4; fill: url(#h_ins); }
+ .wallsolid { stroke: #111; stroke-width: 1.4; fill: #d9d9d9; }
+ .thin { stroke: #111; stroke-width: 0.8; fill: none; }
+ .hair { stroke: #555; stroke-width: 0.5; fill: none; }
+ .dash { stroke: #111; stroke-width: 0.8; fill: none; stroke-dasharray: 6 3; }
+ .axis { stroke: #b00; stroke-width: 0.6; fill: none; stroke-dasharray: 14 3 2 3; }
+ .dim { stroke: #333; stroke-width: 0.6; fill: none; }
+ .equip { stroke: #0a4d8c; stroke-width: 1.0; fill: #e7f0fa; }
+ .equipline { stroke: #0a4d8c; stroke-width: 1.2; fill: none; }
+ .heat { stroke: #b03000; stroke-width: 1.0; fill: #fde3d6; }
+ .slat { stroke: #555; stroke-width: 0.8; fill: url(#h_slat); }
+ .ins { stroke: #333; stroke-width: 0.6; fill: url(#h_ins); }
+ .wood { stroke: #6b3d12; stroke-width: 0.8; fill: #f3dfc2; }
+ .steel { stroke: #333; stroke-width: 0.8; fill: #9aa3ab; }
+ .ground { stroke: none; fill: url(#h_ground); }
+ .film { stroke: #0a7a2a; stroke-width: 1.2; fill: none; stroke-dasharray: 4 2; }
+ .mesh { stroke: #555; stroke-width: 1.0; fill: none; stroke-dasharray: 1 2; }
+ .air_w { stroke: #1565c0; stroke-width: 1.6; fill: none; }
+ .air_s { stroke: #e65100; stroke-width: 1.6; fill: none; stroke-dasharray: 7 3; }
+ .wire { stroke: #111; stroke-width: 1.0; fill: none; }
+ .bus { stroke: #6a1b9a; stroke-width: 1.6; fill: none; }
+ .box { stroke: #111; stroke-width: 1.0; fill: #fff; }
+ .boxg { stroke: #111; stroke-width: 1.0; fill: #f1f1f1; }
+ .stage1 { stroke: #111; stroke-width: 1.2; fill: #cfe3cf; }
+ .stage2 { stroke: #111; stroke-width: 1.2; fill: #fff0c2; }
+ .stage4 { stroke: #111; stroke-width: 1.2; fill: #f4d6d6; }
+ .pile89 { stroke: #111; stroke-width: 1; fill: #fff; }
+ .pile108 { stroke: #111; stroke-width: 1; fill: #111; }
+</style>
+<pattern id="h_ins" width="10" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,3 Q2.5,0 5,3 T10,3" stroke="#999" stroke-width="0.6" fill="none"/></pattern>
+<pattern id="h_slat" width="6" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,0 L0,6 M3,0 L3,6" stroke="#999" stroke-width="0.6"/></pattern>
+<pattern id="h_ground" width="8" height="8" patternUnits="userSpaceOnUse">
+ <path d="M0,8 L8,0" stroke="#8a6d3b" stroke-width="0.7"/></pattern>
+<marker id="arr_air_w" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1565c0"/></marker>
+<marker id="arr_air_s" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e65100"/></marker>
+<marker id="arr_thin" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker>
+<marker id="arr_wire" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#111"/></marker>
+<marker id="arr_bus" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#6a1b9a"/></marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1131" fill="#fff"/>
+<rect x="40.0" y="15.0" width="1545.0" height="1101.0" class="thick" />
+<rect x="945.0" y="1006.0" width="640.0" height="110.0" class="thick" />
+<line x1="945.0" y1="1036.0" x2="1585.0" y2="1036.0" class="thin" />
+<line x1="945.0" y1="1068.0" x2="1585.0" y2="1068.0" class="thin" />
+<line x1="1415.0" y1="1036.0" x2="1415.0" y2="1116.0" class="thin" />
+<line x1="1505.0" y1="1036.0" x2="1505.0" y2="1116.0" class="thin" />
+<text x="953.0" y="1026.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Модульный автономный курятник 100→400 несушек (ЛПХ). Эскизная документация</text>
+<text x="953.0" y="1050.0" font-size="11.5" text-anchor="start" font-weight="bold" class="txt">А-04. Свайное поле на 4 модуля, схема обвязки, лаг, перекрытия и</text>
+<text x="953.0" y="1064.0" font-size="11.5" text-anchor="start" font-weight="bold" class="txt">прогонов</text>
+<text x="953.0" y="1086.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Условно 1 м = 62 px. Размеры в мм</text>
+<text x="953.0" y="1103.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Не является проектной документацией по ГОСТ Р 21.101. Несущие конструкции и электроустановка —</text>
+<text x="953.0" y="1114.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">проверка и подпись специалистов с допуском (см. док. 01 и 09).</text>
+<text x="1423.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Стадия</text>
+<text x="1460.0" y="1086.0" font-size="12" text-anchor="middle" font-weight="normal" class="txt">Эскиз</text>
+<text x="1513.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Лист</text>
+<text x="1545.0" y="1091.0" font-size="16" text-anchor="middle" font-weight="bold" class="txt">4</text>
+<text x="1423.0" y="1109.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">08.12.2026</text>
+<text x="60.0" y="60.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">1. Свайное поле (план). ● — свая 108×3000, лопасть 300; ○ — свая 89×3000, лопасть 250</text>
+<rect x="120.0" y="130.0" width="334.8" height="458.8" class="stage1" opacity="0.45"/>
+<rect x="454.8" y="130.0" width="186.0" height="458.8" class="stage2" opacity="0.45"/>
+<rect x="640.8" y="130.0" width="372.0" height="458.8" class="stage4" opacity="0.45"/>
+<line x1="120.0" y1="130.0" x2="1012.8" y2="130.0" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="120.0" y1="216.8" x2="1012.8" y2="216.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="120.0" y1="402.8" x2="1012.8" y2="402.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="120.0" y1="588.8" x2="1012.8" y2="588.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="120.0" y1="130.0" x2="120.0" y2="588.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="268.8" y1="130.0" x2="268.8" y2="588.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="454.8" y1="130.0" x2="454.8" y2="588.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="640.8" y1="130.0" x2="640.8" y2="588.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="826.8" y1="130.0" x2="826.8" y2="588.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="1012.8" y1="130.0" x2="1012.8" y2="588.8" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<circle cx="120.0" cy="130.0" r="6.5" class="pile89" />
+<circle cx="120.0" cy="216.8" r="6.5" class="pile89" />
+<circle cx="120.0" cy="309.8" r="6.5" class="pile89" />
+<circle cx="120.0" cy="402.8" r="6.5" class="pile89" />
+<circle cx="120.0" cy="495.8" r="6.5" class="pile89" />
+<circle cx="120.0" cy="588.8" r="6.5" class="pile89" />
+<circle cx="194.4" cy="130.0" r="6.5" class="pile89" />
+<circle cx="194.4" cy="216.8" r="6.5" class="pile89" />
+<circle cx="194.4" cy="402.8" r="6.5" class="pile89" />
+<circle cx="194.4" cy="588.8" r="6.5" class="pile89" />
+<circle cx="268.8" cy="130.0" r="6.5" class="pile108" />
+<circle cx="268.8" cy="216.8" r="6.5" class="pile108" />
+<circle cx="268.8" cy="309.8" r="6.5" class="pile108" />
+<circle cx="268.8" cy="402.8" r="6.5" class="pile108" />
+<circle cx="268.8" cy="495.8" r="6.5" class="pile108" />
+<circle cx="268.8" cy="588.8" r="6.5" class="pile108" />
+<circle cx="361.8" cy="130.0" r="6.5" class="pile89" />
+<circle cx="361.8" cy="216.8" r="6.5" class="pile89" />
+<circle cx="361.8" cy="402.8" r="6.5" class="pile89" />
+<circle cx="361.8" cy="588.8" r="6.5" class="pile89" />
+<circle cx="454.8" cy="130.0" r="6.5" class="pile108" />
+<circle cx="454.8" cy="216.8" r="6.5" class="pile108" />
+<circle cx="454.8" cy="309.8" r="6.5" class="pile108" />
+<circle cx="454.8" cy="402.8" r="6.5" class="pile108" />
+<circle cx="454.8" cy="495.8" r="6.5" class="pile108" />
+<circle cx="454.8" cy="588.8" r="6.5" class="pile108" />
+<circle cx="547.8" cy="130.0" r="6.5" class="pile89" />
+<circle cx="547.8" cy="216.8" r="6.5" class="pile89" />
+<circle cx="547.8" cy="402.8" r="6.5" class="pile89" />
+<circle cx="547.8" cy="588.8" r="6.5" class="pile89" />
+<circle cx="640.8" cy="130.0" r="6.5" class="pile108" />
+<circle cx="640.8" cy="216.8" r="6.5" class="pile108" />
+<circle cx="640.8" cy="309.8" r="6.5" class="pile108" />
+<circle cx="640.8" cy="402.8" r="6.5" class="pile108" />
+<circle cx="640.8" cy="495.8" r="6.5" class="pile108" />
+<circle cx="640.8" cy="588.8" r="6.5" class="pile108" />
+<circle cx="733.8" cy="130.0" r="6.5" class="pile89" />
+<circle cx="733.8" cy="216.8" r="6.5" class="pile89" />
+<circle cx="733.8" cy="402.8" r="6.5" class="pile89" />
+<circle cx="733.8" cy="588.8" r="6.5" class="pile89" />
+<circle cx="826.8" cy="130.0" r="6.5" class="pile108" />
+<circle cx="826.8" cy="216.8" r="6.5" class="pile108" />
+<circle cx="826.8" cy="309.8" r="6.5" class="pile108" />
+<circle cx="826.8" cy="402.8" r="6.5" class="pile108" />
+<circle cx="826.8" cy="495.8" r="6.5" class="pile108" />
+<circle cx="826.8" cy="588.8" r="6.5" class="pile108" />
+<circle cx="919.8" cy="130.0" r="6.5" class="pile89" />
+<circle cx="919.8" cy="216.8" r="6.5" class="pile89" />
+<circle cx="919.8" cy="402.8" r="6.5" class="pile89" />
+<circle cx="919.8" cy="588.8" r="6.5" class="pile89" />
+<circle cx="1012.8" cy="130.0" r="6.5" class="pile108" />
+<circle cx="1012.8" cy="216.8" r="6.5" class="pile108" />
+<circle cx="1012.8" cy="309.8" r="6.5" class="pile108" />
+<circle cx="1012.8" cy="402.8" r="6.5" class="pile108" />
+<circle cx="1012.8" cy="495.8" r="6.5" class="pile108" />
+<circle cx="1012.8" cy="588.8" r="6.5" class="pile108" />
+<circle cx="120.0" cy="84.8" r="10.0" class="thin" fill="#fff"/>
+<text x="120.0" y="88.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">1</text>
+<line x1="120.0" y1="92.8" x2="120.0" y2="613.6" class="axis" />
+<circle cx="268.8" cy="84.8" r="10.0" class="thin" fill="#fff"/>
+<text x="268.8" y="88.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">2</text>
+<line x1="268.8" y1="92.8" x2="268.8" y2="613.6" class="axis" />
+<circle cx="454.8" cy="84.8" r="10.0" class="thin" fill="#fff"/>
+<text x="454.8" y="88.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">3</text>
+<line x1="454.8" y1="92.8" x2="454.8" y2="613.6" class="axis" />
+<circle cx="640.8" cy="84.8" r="10.0" class="thin" fill="#fff"/>
+<text x="640.8" y="88.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">4</text>
+<line x1="640.8" y1="92.8" x2="640.8" y2="613.6" class="axis" />
+<circle cx="826.8" cy="84.8" r="10.0" class="thin" fill="#fff"/>
+<text x="826.8" y="88.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">5</text>
+<line x1="826.8" y1="92.8" x2="826.8" y2="613.6" class="axis" />
+<circle cx="1012.8" cy="84.8" r="10.0" class="thin" fill="#fff"/>
+<text x="1012.8" y="88.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">6</text>
+<line x1="1012.8" y1="92.8" x2="1012.8" y2="613.6" class="axis" />
+<circle cx="70.6" cy="130.0" r="10.0" class="thin" fill="#fff"/>
+<text x="70.6" y="134.0" font-size="11" text-anchor="middle" font-weight="bold" class="txt">А</text>
+<line x1="76.6" y1="130.0" x2="1031.4" y2="130.0" class="axis" />
+<circle cx="70.6" cy="216.8" r="10.0" class="thin" fill="#fff"/>
+<text x="70.6" y="220.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">Б</text>
+<line x1="76.6" y1="216.8" x2="1031.4" y2="216.8" class="axis" />
+<circle cx="70.6" cy="588.8" r="10.0" class="thin" fill="#fff"/>
+<text x="70.6" y="592.8" font-size="11" text-anchor="middle" font-weight="bold" class="txt">В</text>
+<line x1="76.6" y1="588.8" x2="1031.4" y2="588.8" class="axis" />
+<line x1="114.0" y1="623.8" x2="200.4" y2="623.8" class="dim" />
+<line x1="116.0" y1="627.8" x2="124.0" y2="619.8" class="thin" />
+<line x1="120.0" y1="596.8" x2="120.0" y2="619.8" class="hair" />
+<line x1="190.4" y1="627.8" x2="198.4" y2="619.8" class="thin" />
+<line x1="194.4" y1="596.8" x2="194.4" y2="619.8" class="hair" />
+<text x="157.2" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1200</text>
+<line x1="188.4" y1="623.8" x2="274.8" y2="623.8" class="dim" />
+<line x1="190.4" y1="627.8" x2="198.4" y2="619.8" class="thin" />
+<line x1="194.4" y1="596.8" x2="194.4" y2="619.8" class="hair" />
+<line x1="264.8" y1="627.8" x2="272.8" y2="619.8" class="thin" />
+<line x1="268.8" y1="596.8" x2="268.8" y2="619.8" class="hair" />
+<text x="231.6" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1200</text>
+<line x1="262.8" y1="623.8" x2="367.8" y2="623.8" class="dim" />
+<line x1="264.8" y1="627.8" x2="272.8" y2="619.8" class="thin" />
+<line x1="268.8" y1="596.8" x2="268.8" y2="619.8" class="hair" />
+<line x1="357.8" y1="627.8" x2="365.8" y2="619.8" class="thin" />
+<line x1="361.8" y1="596.8" x2="361.8" y2="619.8" class="hair" />
+<text x="315.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="355.8" y1="623.8" x2="460.8" y2="623.8" class="dim" />
+<line x1="357.8" y1="627.8" x2="365.8" y2="619.8" class="thin" />
+<line x1="361.8" y1="596.8" x2="361.8" y2="619.8" class="hair" />
+<line x1="450.8" y1="627.8" x2="458.8" y2="619.8" class="thin" />
+<line x1="454.8" y1="596.8" x2="454.8" y2="619.8" class="hair" />
+<text x="408.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="448.8" y1="623.8" x2="553.8" y2="623.8" class="dim" />
+<line x1="450.8" y1="627.8" x2="458.8" y2="619.8" class="thin" />
+<line x1="454.8" y1="596.8" x2="454.8" y2="619.8" class="hair" />
+<line x1="543.8" y1="627.8" x2="551.8" y2="619.8" class="thin" />
+<line x1="547.8" y1="596.8" x2="547.8" y2="619.8" class="hair" />
+<text x="501.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="541.8" y1="623.8" x2="646.8" y2="623.8" class="dim" />
+<line x1="543.8" y1="627.8" x2="551.8" y2="619.8" class="thin" />
+<line x1="547.8" y1="596.8" x2="547.8" y2="619.8" class="hair" />
+<line x1="636.8" y1="627.8" x2="644.8" y2="619.8" class="thin" />
+<line x1="640.8" y1="596.8" x2="640.8" y2="619.8" class="hair" />
+<text x="594.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="634.8" y1="623.8" x2="739.8" y2="623.8" class="dim" />
+<line x1="636.8" y1="627.8" x2="644.8" y2="619.8" class="thin" />
+<line x1="640.8" y1="596.8" x2="640.8" y2="619.8" class="hair" />
+<line x1="729.8" y1="627.8" x2="737.8" y2="619.8" class="thin" />
+<line x1="733.8" y1="596.8" x2="733.8" y2="619.8" class="hair" />
+<text x="687.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="727.8" y1="623.8" x2="832.8" y2="623.8" class="dim" />
+<line x1="729.8" y1="627.8" x2="737.8" y2="619.8" class="thin" />
+<line x1="733.8" y1="596.8" x2="733.8" y2="619.8" class="hair" />
+<line x1="822.8" y1="627.8" x2="830.8" y2="619.8" class="thin" />
+<line x1="826.8" y1="596.8" x2="826.8" y2="619.8" class="hair" />
+<text x="780.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="820.8" y1="623.8" x2="925.8" y2="623.8" class="dim" />
+<line x1="822.8" y1="627.8" x2="830.8" y2="619.8" class="thin" />
+<line x1="826.8" y1="596.8" x2="826.8" y2="619.8" class="hair" />
+<line x1="915.8" y1="627.8" x2="923.8" y2="619.8" class="thin" />
+<line x1="919.8" y1="596.8" x2="919.8" y2="619.8" class="hair" />
+<text x="873.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="913.8" y1="623.8" x2="1018.8" y2="623.8" class="dim" />
+<line x1="915.8" y1="627.8" x2="923.8" y2="619.8" class="thin" />
+<line x1="919.8" y1="596.8" x2="919.8" y2="619.8" class="hair" />
+<line x1="1008.8" y1="627.8" x2="1016.8" y2="619.8" class="thin" />
+<line x1="1012.8" y1="596.8" x2="1012.8" y2="619.8" class="hair" />
+<text x="966.3" y="620.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1500</text>
+<line x1="114.0" y1="646.8" x2="1018.8" y2="646.8" class="dim" />
+<line x1="116.0" y1="650.8" x2="124.0" y2="642.8" class="thin" />
+<line x1="1008.8" y1="650.8" x2="1016.8" y2="642.8" class="thin" />
+<text x="566.4" y="643.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">14400</text>
+<line x1="1052.8" y1="124.0" x2="1052.8" y2="222.8" class="dim" />
+<line x1="1048.8" y1="134.0" x2="1056.8" y2="126.0" class="thin" />
+<line x1="1020.8" y1="130.0" x2="1048.8" y2="130.0" class="hair" />
+<line x1="1048.8" y1="220.8" x2="1056.8" y2="212.8" class="thin" />
+<line x1="1020.8" y1="216.8" x2="1048.8" y2="216.8" class="hair" />
+<text x="1049.8" y="173.4" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 1049.8 173.4)">1400</text>
+<line x1="1052.8" y1="210.8" x2="1052.8" y2="315.8" class="dim" />
+<line x1="1048.8" y1="220.8" x2="1056.8" y2="212.8" class="thin" />
+<line x1="1020.8" y1="216.8" x2="1048.8" y2="216.8" class="hair" />
+<line x1="1048.8" y1="313.8" x2="1056.8" y2="305.8" class="thin" />
+<line x1="1020.8" y1="309.8" x2="1048.8" y2="309.8" class="hair" />
+<text x="1049.8" y="263.3" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 1049.8 263.3)">1500</text>
+<line x1="1052.8" y1="303.8" x2="1052.8" y2="408.8" class="dim" />
+<line x1="1048.8" y1="313.8" x2="1056.8" y2="305.8" class="thin" />
+<line x1="1020.8" y1="309.8" x2="1048.8" y2="309.8" class="hair" />
+<line x1="1048.8" y1="406.8" x2="1056.8" y2="398.8" class="thin" />
+<line x1="1020.8" y1="402.8" x2="1048.8" y2="402.8" class="hair" />
+<text x="1049.8" y="356.3" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 1049.8 356.3)">1500</text>
+<line x1="1052.8" y1="396.8" x2="1052.8" y2="501.8" class="dim" />
+<line x1="1048.8" y1="406.8" x2="1056.8" y2="398.8" class="thin" />
+<line x1="1020.8" y1="402.8" x2="1048.8" y2="402.8" class="hair" />
+<line x1="1048.8" y1="499.8" x2="1056.8" y2="491.8" class="thin" />
+<line x1="1020.8" y1="495.8" x2="1048.8" y2="495.8" class="hair" />
+<text x="1049.8" y="449.3" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 1049.8 449.3)">1500</text>
+<line x1="1052.8" y1="489.8" x2="1052.8" y2="594.8" class="dim" />
+<line x1="1048.8" y1="499.8" x2="1056.8" y2="491.8" class="thin" />
+<line x1="1020.8" y1="495.8" x2="1048.8" y2="495.8" class="hair" />
+<line x1="1048.8" y1="592.8" x2="1056.8" y2="584.8" class="thin" />
+<line x1="1020.8" y1="588.8" x2="1048.8" y2="588.8" class="hair" />
+<text x="1049.8" y="542.3" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 1049.8 542.3)">1500</text>
+<line x1="1076.8" y1="124.0" x2="1076.8" y2="594.8" class="dim" />
+<line x1="1072.8" y1="134.0" x2="1080.8" y2="126.0" class="thin" />
+<line x1="1072.8" y1="592.8" x2="1080.8" y2="584.8" class="thin" />
+<text x="1073.8" y="359.4" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 1073.8 359.4)">7400</text>
+<text x="287.4" y="356.3" font-size="13" text-anchor="middle" font-weight="bold" class="txt">шаг 1</text>
+<text x="547.8" y="356.3" font-size="13" text-anchor="middle" font-weight="bold" class="txt">шаг 2</text>
+<text x="826.8" y="356.3" font-size="13" text-anchor="middle" font-weight="bold" class="txt">шаг 4 (М3, М4)</text>
+<text x="1110.0" y="120.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Ведомость свай</text>
+<rect x="1110.0" y="130.0" width="85.0" height="22.0" class="box" />
+<text x="1152.0" y="146.0" font-size="11" text-anchor="middle" font-weight="bold" class="txt">Шаг</text>
+<rect x="1195.0" y="130.0" width="85.0" height="22.0" class="box" />
+<text x="1237.0" y="146.0" font-size="11" text-anchor="middle" font-weight="bold" class="txt">Ø89</text>
+<rect x="1280.0" y="130.0" width="85.0" height="22.0" class="box" />
+<text x="1322.0" y="146.0" font-size="11" text-anchor="middle" font-weight="bold" class="txt">Ø108</text>
+<rect x="1365.0" y="130.0" width="85.0" height="22.0" class="box" />
+<text x="1407.0" y="146.0" font-size="11" text-anchor="middle" font-weight="bold" class="txt">Всего</text>
+<rect x="1110.0" y="152.0" width="85.0" height="22.0" class="box" />
+<text x="1152.0" y="168.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">1 мод.</text>
+<rect x="1195.0" y="152.0" width="85.0" height="22.0" class="box" />
+<text x="1237.0" y="168.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">14</text>
+<rect x="1280.0" y="152.0" width="85.0" height="22.0" class="box" />
+<text x="1322.0" y="168.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">12</text>
+<rect x="1365.0" y="152.0" width="85.0" height="22.0" class="box" />
+<text x="1407.0" y="168.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">26</text>
+<rect x="1110.0" y="174.0" width="85.0" height="22.0" class="box" />
+<text x="1152.0" y="190.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">2 мод.</text>
+<rect x="1195.0" y="174.0" width="85.0" height="22.0" class="box" />
+<text x="1237.0" y="190.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">18</text>
+<rect x="1280.0" y="174.0" width="85.0" height="22.0" class="box" />
+<text x="1322.0" y="190.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">18</text>
+<rect x="1365.0" y="174.0" width="85.0" height="22.0" class="box" />
+<text x="1407.0" y="190.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">36</text>
+<rect x="1110.0" y="196.0" width="85.0" height="22.0" class="box" />
+<text x="1152.0" y="212.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">4 мод.</text>
+<rect x="1195.0" y="196.0" width="85.0" height="22.0" class="box" />
+<text x="1237.0" y="212.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">26</text>
+<rect x="1280.0" y="196.0" width="85.0" height="22.0" class="box" />
+<text x="1322.0" y="212.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">30</text>
+<rect x="1365.0" y="196.0" width="85.0" height="22.0" class="box" />
+<text x="1407.0" y="212.0" font-size="11" text-anchor="middle" font-weight="normal" class="txt">56</text>
+<text x="1110.0" y="235.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">Нагрузки (calc/structure.py, предварительно):</text>
+<text x="1110.0" y="250.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">свая под поперечной стеной, макс. 41 кН (расч.);</text>
+<text x="1110.0" y="265.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">промежуточная свая ≈ 20 кН.</text>
+<text x="1110.0" y="280.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">Несущая способность (оценка производителей):</text>
+<text x="1110.0" y="295.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">Ø89/250 — 25–35 кН; Ø108/300 — 40–60 кН.</text>
+<text x="1110.0" y="310.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">Обязательно: пробное завинчивание 2 свай с</text>
+<text x="1110.0" y="325.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">контролем момента; при недоборе — Ø133</text>
+<text x="1110.0" y="340.0" font-size="10.5" text-anchor="start" font-weight="normal" class="txt">или доп. сваи. Решение — инженер (док. 09).</text>
+<text x="60.0" y="695.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">2. Схема каркаса одного модуля (план): лаги пола / балки перекрытия / прогоны кровли</text>
+<rect x="90.0" y="715.0" width="108.0" height="266.4" class="thin" />
+<line x1="90.0" y1="765.4" x2="198.0" y2="765.4" class="dash" />
+<line x1="90.0" y1="715.0" x2="90.0" y2="981.4" class="thick" />
+<line x1="198.0" y1="715.0" x2="198.0" y2="981.4" class="thick" />
+<line x1="90.0" y1="715.0" x2="90.0" y2="981.4" class="thin" stroke="#6b3d12" stroke-width="1.6"/>
+<line x1="111.6" y1="715.0" x2="111.6" y2="981.4" class="thin" stroke="#6b3d12" stroke-width="1.6"/>
+<line x1="133.2" y1="715.0" x2="133.2" y2="981.4" class="thin" stroke="#6b3d12" stroke-width="1.6"/>
+<line x1="154.8" y1="715.0" x2="154.8" y2="981.4" class="thin" stroke="#6b3d12" stroke-width="1.6"/>
+<line x1="176.4" y1="715.0" x2="176.4" y2="981.4" class="thin" stroke="#6b3d12" stroke-width="1.6"/>
+<line x1="198.0" y1="715.0" x2="198.0" y2="981.4" class="thin" stroke="#6b3d12" stroke-width="1.6"/>
+<line x1="97.2" y1="765.4" x2="97.2" y2="873.4" class="thin" stroke="#6b3d12" stroke-width="1.0" stroke-dasharray="3 2"/>
+<line x1="118.8" y1="765.4" x2="118.8" y2="873.4" class="thin" stroke="#6b3d12" stroke-width="1.0" stroke-dasharray="3 2"/>
+<line x1="140.4" y1="765.4" x2="140.4" y2="873.4" class="thin" stroke="#6b3d12" stroke-width="1.0" stroke-dasharray="3 2"/>
+<line x1="162.0" y1="765.4" x2="162.0" y2="873.4" class="thin" stroke="#6b3d12" stroke-width="1.0" stroke-dasharray="3 2"/>
+<line x1="183.6" y1="765.4" x2="183.6" y2="873.4" class="thin" stroke="#6b3d12" stroke-width="1.0" stroke-dasharray="3 2"/>
+<line x1="205.2" y1="765.4" x2="205.2" y2="873.4" class="thin" stroke="#6b3d12" stroke-width="1.0" stroke-dasharray="3 2"/>
+<line x1="84.0" y1="715.0" x2="204.0" y2="715.0" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="84.0" y1="765.4" x2="204.0" y2="765.4" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="84.0" y1="873.4" x2="204.0" y2="873.4" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<line x1="84.0" y1="981.4" x2="204.0" y2="981.4" class="thin" stroke="#6b3d12" stroke-width="3"/>
+<text x="90.0" y="1001.4" font-size="10.5" text-anchor="start" font-weight="bold" class="txt">Лаги пола 50×200 (вдоль y)</text>
+<text x="90.0" y="1016.4" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">шаг 0,6; в пролёте Б–4,4 — шаг 0,4 (настил +</text>
+<text x="90.0" y="1028.4" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">яма 3,5 кПа)</text>
+<rect x="390.0" y="715.0" width="108.0" height="266.4" class="thin" />
+<line x1="390.0" y1="765.4" x2="498.0" y2="765.4" class="dash" />
+<line x1="390.0" y1="715.0" x2="390.0" y2="981.4" class="thick" />
+<line x1="498.0" y1="715.0" x2="498.0" y2="981.4" class="thick" />
+<line x1="390.0" y1="715.0" x2="498.0" y2="715.0" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="736.6" x2="498.0" y2="736.6" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="758.2" x2="498.0" y2="758.2" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="779.8" x2="498.0" y2="779.8" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="801.4" x2="498.0" y2="801.4" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="823.0" x2="498.0" y2="823.0" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="844.6" x2="498.0" y2="844.6" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="866.2" x2="498.0" y2="866.2" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="887.8" x2="498.0" y2="887.8" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="909.4" x2="498.0" y2="909.4" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="931.0" x2="498.0" y2="931.0" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="952.6" x2="498.0" y2="952.6" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<line x1="390.0" y1="974.2" x2="498.0" y2="974.2" class="thin" stroke="#0a4d8c" stroke-width="1.6"/>
+<text x="390.0" y="1001.4" font-size="10.5" text-anchor="start" font-weight="bold" class="txt">Балки перекрытия 50×150 (вдоль x)</text>
+<text x="390.0" y="1016.4" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">шаг 0,6, пролёт 3,0 между поперечными</text>
+<text x="390.0" y="1028.4" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">стенами</text>
+<rect x="690.0" y="715.0" width="108.0" height="266.4" class="thin" />
+<line x1="690.0" y1="765.4" x2="798.0" y2="765.4" class="dash" />
+<line x1="690.0" y1="715.0" x2="690.0" y2="981.4" class="thick" />
+<line x1="798.0" y1="715.0" x2="798.0" y2="981.4" class="thick" />
+<line x1="680.0" y1="697.0" x2="808.0" y2="697.0" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="725.8" x2="808.0" y2="725.8" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="754.6" x2="808.0" y2="754.6" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="783.4" x2="808.0" y2="783.4" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="812.2" x2="808.0" y2="812.2" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="841.0" x2="808.0" y2="841.0" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="869.8" x2="808.0" y2="869.8" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="898.6" x2="808.0" y2="898.6" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="927.4" x2="808.0" y2="927.4" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="956.2" x2="808.0" y2="956.2" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<line x1="680.0" y1="985.0" x2="808.0" y2="985.0" class="thin" stroke="#b03000" stroke-width="1.6"/>
+<text x="690.0" y="1001.4" font-size="10.5" text-anchor="start" font-weight="bold" class="txt">Прогоны кровли 50×200 (вдоль x)</text>
+<text x="690.0" y="1016.4" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">шаг 0,8 по скату, пролёт 3,0; снег. район V</text>
+<text x="690.0" y="1028.4" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">(2,5 кПа)</text>
+</svg>

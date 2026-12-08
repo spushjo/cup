@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<title>А-03 Разрез 1-1</title>
+<defs>
+<style>
+ .txt { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+ .thick { stroke: #111; stroke-width: 2.2; fill: none; }
+ .wall { stroke: #111; stroke-width: 1.4; fill: url(#h_ins); }
+ .wallsolid { stroke: #111; stroke-width: 1.4; fill: #d9d9d9; }
+ .thin { stroke: #111; stroke-width: 0.8; fill: none; }
+ .hair { stroke: #555; stroke-width: 0.5; fill: none; }
+ .dash { stroke: #111; stroke-width: 0.8; fill: none; stroke-dasharray: 6 3; }
+ .axis { stroke: #b00; stroke-width: 0.6; fill: none; stroke-dasharray: 14 3 2 3; }
+ .dim { stroke: #333; stroke-width: 0.6; fill: none; }
+ .equip { stroke: #0a4d8c; stroke-width: 1.0; fill: #e7f0fa; }
+ .equipline { stroke: #0a4d8c; stroke-width: 1.2; fill: none; }
+ .heat { stroke: #b03000; stroke-width: 1.0; fill: #fde3d6; }
+ .slat { stroke: #555; stroke-width: 0.8; fill: url(#h_slat); }
+ .ins { stroke: #333; stroke-width: 0.6; fill: url(#h_ins); }
+ .wood { stroke: #6b3d12; stroke-width: 0.8; fill: #f3dfc2; }
+ .steel { stroke: #333; stroke-width: 0.8; fill: #9aa3ab; }
+ .ground { stroke: none; fill: url(#h_ground); }
+ .film { stroke: #0a7a2a; stroke-width: 1.2; fill: none; stroke-dasharray: 4 2; }
+ .mesh { stroke: #555; stroke-width: 1.0; fill: none; stroke-dasharray: 1 2; }
+ .air_w { stroke: #1565c0; stroke-width: 1.6; fill: none; }
+ .air_s { stroke: #e65100; stroke-width: 1.6; fill: none; stroke-dasharray: 7 3; }
+ .wire { stroke: #111; stroke-width: 1.0; fill: none; }
+ .bus { stroke: #6a1b9a; stroke-width: 1.6; fill: none; }
+ .box { stroke: #111; stroke-width: 1.0; fill: #fff; }
+ .boxg { stroke: #111; stroke-width: 1.0; fill: #f1f1f1; }
+ .stage1 { stroke: #111; stroke-width: 1.2; fill: #cfe3cf; }
+ .stage2 { stroke: #111; stroke-width: 1.2; fill: #fff0c2; }
+ .stage4 { stroke: #111; stroke-width: 1.2; fill: #f4d6d6; }
+ .pile89 { stroke: #111; stroke-width: 1; fill: #fff; }
+ .pile108 { stroke: #111; stroke-width: 1; fill: #111; }
+</style>
+<pattern id="h_ins" width="10" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,3 Q2.5,0 5,3 T10,3" stroke="#999" stroke-width="0.6" fill="none"/></pattern>
+<pattern id="h_slat" width="6" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,0 L0,6 M3,0 L3,6" stroke="#999" stroke-width="0.6"/></pattern>
+<pattern id="h_ground" width="8" height="8" patternUnits="userSpaceOnUse">
+ <path d="M0,8 L8,0" stroke="#8a6d3b" stroke-width="0.7"/></pattern>
+<marker id="arr_air_w" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1565c0"/></marker>
+<marker id="arr_air_s" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e65100"/></marker>
+<marker id="arr_thin" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker>
+<marker id="arr_wire" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#111"/></marker>
+<marker id="arr_bus" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#6a1b9a"/></marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1131" fill="#fff"/>
+<rect x="40.0" y="15.0" width="1545.0" height="1101.0" class="thick" />
+<rect x="945.0" y="1006.0" width="640.0" height="110.0" class="thick" />
+<line x1="945.0" y1="1036.0" x2="1585.0" y2="1036.0" class="thin" />
+<line x1="945.0" y1="1068.0" x2="1585.0" y2="1068.0" class="thin" />
+<line x1="1415.0" y1="1036.0" x2="1415.0" y2="1116.0" class="thin" />
+<line x1="1505.0" y1="1036.0" x2="1505.0" y2="1116.0" class="thin" />
+<text x="953.0" y="1026.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Модульный автономный курятник 100→400 несушек (ЛПХ). Эскизная документация</text>
+<text x="953.0" y="1050.0" font-size="11.5" text-anchor="start" font-weight="bold" class="txt">А-03. Разрез 1-1 по модулю (север слева). Схема воздухообмена</text>
+<text x="953.0" y="1064.0" font-size="11.5" text-anchor="start" font-weight="bold" class="txt">зимой и летом</text>
+<text x="953.0" y="1086.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Условно 1 м = 88 px. Размеры в мм, отметки в м</text>
+<text x="953.0" y="1103.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Не является проектной документацией по ГОСТ Р 21.101. Несущие конструкции и электроустановка —</text>
+<text x="953.0" y="1114.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">проверка и подпись специалистов с допуском (см. док. 01 и 09).</text>
+<text x="1423.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Стадия</text>
+<text x="1460.0" y="1086.0" font-size="12" text-anchor="middle" font-weight="normal" class="txt">Эскиз</text>
+<text x="1513.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Лист</text>
+<text x="1545.0" y="1091.0" font-size="16" text-anchor="middle" font-weight="bold" class="txt">3</text>
+<text x="1423.0" y="1109.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">08.12.2026</text>
+<rect x="102.0" y="681.4" width="827.2" height="255.2" class="ground" />
+<line x1="102.0" y1="681.4" x2="929.2" y2="681.4" class="thick" />
+<rect x="185.5" y="637.4" width="9.0" height="264.0" class="steel" />
+<line x1="177.0" y1="883.8" x2="203.0" y2="875.0" class="thick" />
+<rect x="178.0" y="634.4" width="24.0" height="3.0" class="steel" />
+<rect x="308.7" y="637.4" width="9.0" height="264.0" class="steel" />
+<line x1="300.2" y1="883.8" x2="326.2" y2="875.0" class="thick" />
+<rect x="301.2" y="634.4" width="24.0" height="3.0" class="steel" />
+<rect x="572.7" y="637.4" width="9.0" height="264.0" class="steel" />
+<line x1="564.2" y1="883.8" x2="590.2" y2="875.0" class="thick" />
+<rect x="565.2" y="634.4" width="24.0" height="3.0" class="steel" />
+<rect x="836.7" y="637.4" width="9.0" height="264.0" class="steel" />
+<line x1="828.2" y1="883.8" x2="854.2" y2="875.0" class="thick" />
+<rect x="829.2" y="634.4" width="24.0" height="3.0" class="steel" />
+<polyline points="97.0,681.4 91.0,674.4 103.0,674.4 97.0,681.4" class="thin" fill="none" />
+<line x1="97.0" y1="674.4" x2="37.0" y2="674.4" class="thin" />
+<text x="89.0" y="671.4" font-size="10" text-anchor="end" font-weight="normal" class="txt">-0,925</text>
+<polyline points="871.2,901.4 877.2,894.4 865.2,894.4 871.2,901.4" class="thin" fill="none" />
+<line x1="871.2" y1="894.4" x2="931.2" y2="894.4" class="thin" />
+<text x="879.2" y="891.4" font-size="10" text-anchor="start" font-weight="normal" class="txt">-3,425</text>
+<text x="881.2" y="915.4" font-size="9" text-anchor="start" font-weight="normal" class="txt">низ сваи (2,5 м в грунте; промерзание ≤ 1,8 м; обойма от пучения;</text>
+<text x="881.2" y="927.4" font-size="9" text-anchor="start" font-weight="normal" class="txt">в пучинистом грунте — XPS 50 по грунту под зданием и 1 м за периметр)</text>
+<rect x="181.2" y="619.8" width="668.8" height="17.6" class="wood" />
+<rect x="181.2" y="602.2" width="668.8" height="17.6" class="ins" />
+<line x1="181.2" y1="602.2" x2="850.0" y2="602.2" class="thin" />
+<rect x="181.2" y="600.0" width="668.8" height="2.2" class="wood" />
+<line x1="181.2" y1="620.8" x2="850.0" y2="620.8" class="mesh" />
+<line x1="178.6" y1="619.8" x2="178.6" y2="707.8" class="mesh" />
+<line x1="852.6" y1="619.8" x2="852.6" y2="707.8" class="mesh" />
+<text x="110.8" y="673.4" font-size="9" text-anchor="start" font-weight="normal" class="txt">проветр. подполье 0,5 м,</text>
+<text x="110.8" y="685.4" font-size="9" text-anchor="start" font-weight="normal" class="txt">сетка 12×12 заглублена 0,3 м</text>
+<polyline points="151.2,600.0 145.2,593.0 157.2,593.0 151.2,600.0" class="thin" fill="none" />
+<line x1="151.2" y1="593.0" x2="91.2" y2="593.0" class="thin" />
+<text x="143.2" y="590.0" font-size="10" text-anchor="end" font-weight="normal" class="txt">±0,000</text>
+<rect x="181.2" y="344.8" width="17.6" height="255.2" class="wall" />
+<rect x="832.4" y="239.2" width="17.6" height="360.8" class="wall" />
+<rect x="307.9" y="388.8" width="10.6" height="211.2" class="wallsolid" />
+<line x1="830.4" y1="600.0" x2="830.4" y2="494.4" class="thin" stroke="#555" stroke-width="2.5"/>
+<line x1="320.5" y1="600.0" x2="320.5" y2="494.4" class="thin" stroke="#555" stroke-width="2.5"/>
+<rect x="198.8" y="375.6" width="633.6" height="13.2" class="ins" />
+<rect x="198.8" y="371.2" width="633.6" height="4.4" class="ins" />
+<line x1="198.8" y1="388.8" x2="832.4" y2="388.8" class="thick" />
+<polyline points="151.2,388.8 145.2,381.8 157.2,381.8 151.2,388.8" class="thin" fill="none" />
+<line x1="151.2" y1="381.8" x2="91.2" y2="381.8" class="thin" />
+<text x="143.2" y="378.8" font-size="10" text-anchor="end" font-weight="normal" class="txt">+2,400</text>
+<line x1="146.0" y1="332.6" x2="885.2" y2="212.7" class="thick" />
+<rect x="143.4" y="334.3" width="5.2" height="17.6" class="wood" />
+<rect x="210.6" y="323.4" width="5.2" height="17.6" class="wood" />
+<rect x="277.8" y="312.5" width="5.2" height="17.6" class="wood" />
+<rect x="345.0" y="301.6" width="5.2" height="17.6" class="wood" />
+<rect x="412.2" y="290.7" width="5.2" height="17.6" class="wood" />
+<rect x="479.4" y="279.8" width="5.2" height="17.6" class="wood" />
+<rect x="546.6" y="269.0" width="5.2" height="17.6" class="wood" />
+<rect x="613.8" y="258.1" width="5.2" height="17.6" class="wood" />
+<rect x="681.0" y="247.2" width="5.2" height="17.6" class="wood" />
+<rect x="748.2" y="236.3" width="5.2" height="17.6" class="wood" />
+<rect x="815.4" y="225.4" width="5.2" height="17.6" class="wood" />
+<rect x="882.6" y="214.5" width="5.2" height="17.6" class="wood" />
+<polyline points="116.0,325.4 110.0,318.4 122.0,318.4 116.0,325.4" class="thin" fill="none" />
+<line x1="116.0" y1="318.4" x2="56.0" y2="318.4" class="thin" />
+<text x="108.0" y="315.4" font-size="10" text-anchor="end" font-weight="normal" class="txt">+3,120</text>
+<polyline points="895.2,219.8 901.2,212.8 889.2,212.8 895.2,219.8" class="thin" fill="none" />
+<line x1="895.2" y1="212.8" x2="955.2" y2="212.8" class="thin" />
+<text x="903.2" y="209.8" font-size="10" text-anchor="start" font-weight="normal" class="txt">+4,320</text>
+<text x="60.0" y="110.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Профлист НС35-0,5 по прогонам 50×200, шаг 0,8 м</text>
+<text x="60.0" y="123.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">(опора — поперечные стены), уклон ≈ 9°</text>
+<text x="471.6" y="327.2" font-size="10" text-anchor="middle" font-weight="normal" class="txt">Холодный чердак, продух по свесам с сеткой</text>
+<rect x="318.5" y="591.2" width="513.9" height="8.8" class="thin" fill="#f6e7b4"/>
+<rect x="318.5" y="551.6" width="220.0" height="4.4" class="slat" />
+<line x1="322.9" y1="600.0" x2="322.9" y2="551.6" class="thin" />
+<line x1="428.5" y1="600.0" x2="428.5" y2="551.6" class="thin" />
+<line x1="534.1" y1="600.0" x2="534.1" y2="551.6" class="thin" />
+<rect x="336.1" y="569.2" width="184.8" height="22.0" class="thin" fill="#d7c49e" stroke="none"/>
+<text x="428.5" y="584.2" font-size="9" text-anchor="middle" font-weight="normal" class="txt">пометная яма 0,55 м (≈19 мес.)</text>
+<polyline points="544.5,551.6 550.5,544.6 538.5,544.6 544.5,551.6" class="thin" fill="none" />
+<line x1="544.5" y1="544.6" x2="604.5" y2="544.6" class="thin" />
+<text x="552.5" y="541.6" font-size="10" text-anchor="start" font-weight="normal" class="txt">+0,550</text>
+<rect x="360.0" y="520.8" width="5.0" height="5.0" class="wood" />
+<rect x="386.4" y="506.1" width="5.0" height="5.0" class="wood" />
+<rect x="412.8" y="491.5" width="5.0" height="5.0" class="wood" />
+<rect x="439.2" y="476.8" width="5.0" height="5.0" class="wood" />
+<rect x="465.6" y="462.1" width="5.0" height="5.0" class="wood" />
+<rect x="492.0" y="447.5" width="5.0" height="5.0" class="wood" />
+<rect x="518.4" y="432.8" width="5.0" height="5.0" class="wood" />
+<circle cx="454.9" cy="512.0" r="3.0" class="equip" />
+<line x1="454.9" y1="512.0" x2="454.9" y2="388.8" class="hair" />
+<rect x="318.5" y="518.2" width="30.8" height="29.0" class="equip" fill="#cfe0f3"/>
+<line x1="349.3" y1="542.8" x2="294.7" y2="547.2" class="equipline" />
+<rect x="293.0" y="547.2" width="15.0" height="5.3" class="equip" />
+<rect x="318.5" y="487.4" width="30.8" height="29.0" class="equip" fill="#cfe0f3"/>
+<line x1="349.3" y1="512.0" x2="294.7" y2="516.4" class="equipline" />
+<rect x="293.0" y="516.4" width="15.0" height="5.3" class="equip" />
+<rect x="318.5" y="456.6" width="30.8" height="29.0" class="equip" fill="#cfe0f3"/>
+<line x1="349.3" y1="481.2" x2="294.7" y2="485.6" class="equipline" />
+<rect x="293.0" y="485.6" width="15.0" height="5.3" class="equip" />
+<text x="336.1" y="437.2" font-size="9" text-anchor="middle" font-weight="normal" class="txt">гнёзда 3 яруса</text>
+<rect x="305.9" y="397.6" width="14.6" height="35.2" class="box" stroke="#e65100" stroke-width="1.8"/>
+<rect x="179.2" y="406.4" width="21.6" height="35.2" class="box" stroke="#e65100" stroke-width="1.8"/>
+<rect x="823.6" y="542.8" width="8.8" height="39.6" class="heat" />
+<rect x="830.4" y="395.8" width="21.6" height="13.2" class="box" stroke="#1565c0" stroke-width="1.8"/>
+<rect x="830.4" y="481.2" width="21.6" height="26.4" class="equip" fill="#ffe0b2"/>
+<rect x="612.4" y="569.2" width="35.2" height="5.3" class="equip" />
+<rect x="621.2" y="534.0" width="17.6" height="35.2" class="equip" />
+<rect x="572.4" y="142.1" width="9.7" height="264.3" class="equip" fill="#fff"/>
+<path d="M565.2,138.0 h24 l-12,-10 z" class="thin" fill="#ddd"/>
+<text x="591.2" y="155.6" font-size="9" text-anchor="start" font-weight="normal" class="txt">Ш Ø110, h 3,0 м (+2,2 → +5,2)</text>
+<rect x="390.6" y="239.0" width="14.1" height="281.8" class="dash" />
+<text x="393.7" y="225.8" font-size="9" text-anchor="end" font-weight="normal" class="txt">В1 EC Ø160 (за плоскостью)</text>
+<polyline points="876.4,388.8 823.6,388.8 542.0,397.6 418.8,432.8 401.2,485.6" class="air_w" fill="none" marker-end="url(#arr_air_w)"/>
+<polyline points="418.8,503.2 402.1,516.4" class="air_w" fill="none" marker-end="url(#arr_air_w)"/>
+<polyline points="542.0,459.2 572.8,415.2 577.2,318.4" class="air_w" fill="none" marker-end="url(#arr_air_w)"/>
+<polyline points="128.4,424.0 242.8,424.0 295.6,415.2 366.0,424.0 586.0,468.0 814.8,494.4 902.8,494.4" class="air_s" fill="none" marker-end="url(#arr_air_s)"/>
+<text x="251.6" y="512.0" font-size="11" text-anchor="middle" font-weight="bold" class="txt">Коридор</text>
+<text x="251.6" y="526.0" font-size="10" text-anchor="middle" font-weight="normal" class="txt">≥ +3 °C</text>
+<text x="682.8" y="454.8" font-size="12" text-anchor="middle" font-weight="bold" class="txt">Птичник</text>
+<text x="682.8" y="468.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">+10…+20 °C зимой</text>
+<line x1="184.0" y1="741.4" x2="319.2" y2="741.4" class="dim" />
+<line x1="186.0" y1="745.4" x2="194.0" y2="737.4" class="thin" />
+<line x1="190.0" y1="681.4" x2="190.0" y2="737.4" class="hair" />
+<line x1="309.2" y1="745.4" x2="317.2" y2="737.4" class="thin" />
+<line x1="313.2" y1="681.4" x2="313.2" y2="737.4" class="hair" />
+<text x="251.6" y="738.4" font-size="10" text-anchor="middle" font-weight="normal" class="txt">1400</text>
+<line x1="307.2" y1="741.4" x2="583.2" y2="741.4" class="dim" />
+<line x1="309.2" y1="745.4" x2="317.2" y2="737.4" class="thin" />
+<line x1="573.2" y1="745.4" x2="581.2" y2="737.4" class="thin" />
+<text x="445.2" y="738.4" font-size="10" text-anchor="middle" font-weight="normal" class="txt">3000</text>
+<line x1="571.2" y1="741.4" x2="847.2" y2="741.4" class="dim" />
+<line x1="573.2" y1="745.4" x2="581.2" y2="737.4" class="thin" />
+<line x1="837.2" y1="745.4" x2="845.2" y2="737.4" class="thin" />
+<text x="709.2" y="738.4" font-size="10" text-anchor="middle" font-weight="normal" class="txt">3000</text>
+<line x1="184.0" y1="763.4" x2="847.2" y2="763.4" class="dim" />
+<line x1="186.0" y1="767.4" x2="194.0" y2="759.4" class="thin" />
+<line x1="837.2" y1="767.4" x2="845.2" y2="759.4" class="thin" />
+<text x="515.6" y="760.4" font-size="10" text-anchor="middle" font-weight="normal" class="txt">7400</text>
+<line x1="896.2" y1="382.8" x2="896.2" y2="606.0" class="dim" />
+<line x1="892.2" y1="392.8" x2="900.2" y2="384.8" class="thin" />
+<line x1="892.2" y1="604.0" x2="900.2" y2="596.0" class="thin" />
+<text x="893.2" y="494.4" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 893.2 494.4)">2400</text>
+<line x1="288.2" y1="545.6" x2="288.2" y2="606.0" class="dim" />
+<line x1="284.2" y1="555.6" x2="292.2" y2="547.6" class="thin" />
+<line x1="284.2" y1="604.0" x2="292.2" y2="596.0" class="thin" />
+<text x="285.2" y="575.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 285.2 575.8)">550</text>
+<text x="1030.0" y="70.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Воздухообмен (расчёт — док. 03)</text>
+<polyline points="1030.0,88.0 1070.0,88.0" class="air_w" fill="none" marker-end="url(#arr_air_w)"/>
+<text x="1080.0" y="92.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Зима: приток через клапаны с противовесом под потолком</text>
+<text x="1080.0" y="106.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">южной стены (смешение с конвекцией нагревателя), вытяжка</text>
+<text x="1080.0" y="120.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">EC-вентилятором В1 с нижней зоны: 107 м³/ч при −25 °C</text>
+<text x="1080.0" y="134.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">(по CO₂ ≤ 2500 ppm), до ≈ 230 м³/ч при 0 °C по влаге.</text>
+<text x="1080.0" y="148.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Ш — всегда открытая шахта: ≈ 15–30 м³/ч самотягой (0…−25 °C,</text>
+<text x="1080.0" y="162.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">оценка, измерить при ПНР); без питания и генератора — единств. вытяжка.</text>
+<polyline points="1030.0,188.0 1070.0,188.0" class="air_s" fill="none" marker-end="url(#arr_air_s)"/>
+<text x="1080.0" y="192.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Лето: решётки северной стены коридора → коридор →</text>
+<text x="1080.0" y="206.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">решётка-клапан перегородки (привод 24 В) → птичник →</text>
+<text x="1080.0" y="220.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">2 осевых вентилятора Ø300 южной стены, до 1 800 м³/ч</text>
+<text x="1080.0" y="234.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">(норма 5,5 м³/ч·кг = 1 045 м³/ч на 100 гол.).</text>
+<text x="1030.0" y="275.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Состав ограждений (узлы — лист А-05)</text>
+<text x="1030.0" y="295.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Стена (U 0,226): профлист С8 / обрешётка 25 (вент. зазор) / мембрана /</text>
+<text x="1030.0" y="309.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">минвата 50 поперёк / минвата 150 в каркасе 50×150 / ПЭ 200 мкм /</text>
+<text x="1030.0" y="323.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">ОСП 9 (выше 1,2 м) или оцинк. профлист (до 1,2 м).</text>
+<text x="1030.0" y="337.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Перекрытие (U 0,214): ОСП 9 / ПЭ 200 мкм / минвата 150 + 50 / ветрозащита.</text>
+<text x="1030.0" y="351.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Пол (U 0,278): линолеум 33 кл. с подъёмом 150 / ОСП 22 / ПЭ 200 /</text>
+<text x="1030.0" y="365.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">минвата 150 между лагами 50×200 / мембрана / сетка 12×12 / подполье.</text>
+<text x="1030.0" y="379.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Обработка древесины огнебиозащитой II группы.</text>
+<text x="1030.0" y="415.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Отметки</text>
+<text x="1030.0" y="435.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Чистый пол ±0,000; верх обвязки −0,225; оголовки свай −0,425.</text>
+<text x="1030.0" y="449.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Планировка −0,925 (подполье ≈ 0,5 м); потолок +2,400.</text>
+<text x="1030.0" y="463.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Кровля по прогонам: север ≈ +3,12, юг ≈ +4,32; перепад 1,2 м.</text>
+<text x="1030.0" y="477.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Свая: 3 000 мм, оголовок 0,5 м над грунтом, заглубление 2,5 м.</text>
+</svg>

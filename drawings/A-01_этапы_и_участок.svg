@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1131" viewBox="0 0 1600 1131">
+<title>А-01 Этапы расширения и размещение</title>
+<defs>
+<style>
+ .txt { font-family: Arial, Helvetica, sans-serif; fill: #111; }
+ .thick { stroke: #111; stroke-width: 2.2; fill: none; }
+ .wall { stroke: #111; stroke-width: 1.4; fill: url(#h_ins); }
+ .wallsolid { stroke: #111; stroke-width: 1.4; fill: #d9d9d9; }
+ .thin { stroke: #111; stroke-width: 0.8; fill: none; }
+ .hair { stroke: #555; stroke-width: 0.5; fill: none; }
+ .dash { stroke: #111; stroke-width: 0.8; fill: none; stroke-dasharray: 6 3; }
+ .axis { stroke: #b00; stroke-width: 0.6; fill: none; stroke-dasharray: 14 3 2 3; }
+ .dim { stroke: #333; stroke-width: 0.6; fill: none; }
+ .equip { stroke: #0a4d8c; stroke-width: 1.0; fill: #e7f0fa; }
+ .equipline { stroke: #0a4d8c; stroke-width: 1.2; fill: none; }
+ .heat { stroke: #b03000; stroke-width: 1.0; fill: #fde3d6; }
+ .slat { stroke: #555; stroke-width: 0.8; fill: url(#h_slat); }
+ .ins { stroke: #333; stroke-width: 0.6; fill: url(#h_ins); }
+ .wood { stroke: #6b3d12; stroke-width: 0.8; fill: #f3dfc2; }
+ .steel { stroke: #333; stroke-width: 0.8; fill: #9aa3ab; }
+ .ground { stroke: none; fill: url(#h_ground); }
+ .film { stroke: #0a7a2a; stroke-width: 1.2; fill: none; stroke-dasharray: 4 2; }
+ .mesh { stroke: #555; stroke-width: 1.0; fill: none; stroke-dasharray: 1 2; }
+ .air_w { stroke: #1565c0; stroke-width: 1.6; fill: none; }
+ .air_s { stroke: #e65100; stroke-width: 1.6; fill: none; stroke-dasharray: 7 3; }
+ .wire { stroke: #111; stroke-width: 1.0; fill: none; }
+ .bus { stroke: #6a1b9a; stroke-width: 1.6; fill: none; }
+ .box { stroke: #111; stroke-width: 1.0; fill: #fff; }
+ .boxg { stroke: #111; stroke-width: 1.0; fill: #f1f1f1; }
+ .stage1 { stroke: #111; stroke-width: 1.2; fill: #cfe3cf; }
+ .stage2 { stroke: #111; stroke-width: 1.2; fill: #fff0c2; }
+ .stage4 { stroke: #111; stroke-width: 1.2; fill: #f4d6d6; }
+ .pile89 { stroke: #111; stroke-width: 1; fill: #fff; }
+ .pile108 { stroke: #111; stroke-width: 1; fill: #111; }
+</style>
+<pattern id="h_ins" width="10" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,3 Q2.5,0 5,3 T10,3" stroke="#999" stroke-width="0.6" fill="none"/></pattern>
+<pattern id="h_slat" width="6" height="6" patternUnits="userSpaceOnUse">
+ <path d="M0,0 L0,6 M3,0 L3,6" stroke="#999" stroke-width="0.6"/></pattern>
+<pattern id="h_ground" width="8" height="8" patternUnits="userSpaceOnUse">
+ <path d="M0,8 L8,0" stroke="#8a6d3b" stroke-width="0.7"/></pattern>
+<marker id="arr_air_w" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1565c0"/></marker>
+<marker id="arr_air_s" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#e65100"/></marker>
+<marker id="arr_thin" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker>
+<marker id="arr_wire" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#111"/></marker>
+<marker id="arr_bus" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 z" fill="#6a1b9a"/></marker>
+</defs>
+<rect x="0" y="0" width="1600" height="1131" fill="#fff"/>
+<rect x="40.0" y="15.0" width="1545.0" height="1101.0" class="thick" />
+<rect x="945.0" y="1006.0" width="640.0" height="110.0" class="thick" />
+<line x1="945.0" y1="1036.0" x2="1585.0" y2="1036.0" class="thin" />
+<line x1="945.0" y1="1068.0" x2="1585.0" y2="1068.0" class="thin" />
+<line x1="1415.0" y1="1036.0" x2="1415.0" y2="1116.0" class="thin" />
+<line x1="1505.0" y1="1036.0" x2="1505.0" y2="1116.0" class="thin" />
+<text x="953.0" y="1026.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Модульный автономный курятник 100→400 несушек (ЛПХ). Эскизная документация</text>
+<text x="953.0" y="1057.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">А-01. Схема размещения и этапы расширения 1 → 2 → 4 модуля</text>
+<text x="953.0" y="1086.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Масштаб условный, размеры в мм</text>
+<text x="953.0" y="1103.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">Не является проектной документацией по ГОСТ Р 21.101. Несущие конструкции и электроустановка —</text>
+<text x="953.0" y="1114.0" font-size="9.5" text-anchor="start" font-weight="normal" class="txt">проверка и подпись специалистов с допуском (см. док. 01 и 09).</text>
+<text x="1423.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Стадия</text>
+<text x="1460.0" y="1086.0" font-size="12" text-anchor="middle" font-weight="normal" class="txt">Эскиз</text>
+<text x="1513.0" y="1056.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">Лист</text>
+<text x="1545.0" y="1091.0" font-size="16" text-anchor="middle" font-weight="bold" class="txt">1</text>
+<text x="1423.0" y="1109.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">08.12.2026</text>
+<text x="60.0" y="45.0" font-size="15" text-anchor="start" font-weight="bold" class="txt">Этапы расширения блока (вид в плане, север вверху)</text>
+<path d="M1500,60 L1510,95 L1500,88 L1490,95 Z" class="thin" fill="#111"/>
+<text x="1500.0" y="55.0" font-size="14" text-anchor="middle" font-weight="bold" class="txt">С</text>
+<text x="70.0" y="83.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Шаг 1: отсек + 1 модуль, 100 гол.</text>
+<rect x="110.0" y="95.0" width="81.6" height="251.6" class="boxg" />
+<text x="150.8" y="220.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">Отсек</text>
+<text x="150.8" y="232.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">+8 °C</text>
+<rect x="191.6" y="142.6" width="102.0" height="204.0" class="stage1" />
+<rect x="191.6" y="95.0" width="102.0" height="47.6" class="box" />
+<text x="242.6" y="244.6" font-size="14" text-anchor="middle" font-weight="bold" class="txt">М1</text>
+<text x="242.6" y="259.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">100 гол.</text>
+<text x="242.6" y="122.8" font-size="9" text-anchor="middle" font-weight="normal" class="txt">коридор 1,4 м</text>
+<line x1="293.6" y1="91.0" x2="293.6" y2="350.6" class="thick" stroke="#c62828" stroke-width="4"/>
+<text x="301.6" y="115.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">временный торец</text>
+<text x="301.6" y="128.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">(обшивка-комплект</text>
+<text x="301.6" y="141.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">переносится)</text>
+<rect x="293.6" y="95.0" width="102.0" height="251.6" class="dash" />
+<text x="344.6" y="336.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">резерв площадки</text>
+<line x1="104.0" y1="371.6" x2="299.6" y2="371.6" class="dim" />
+<line x1="106.0" y1="375.6" x2="114.0" y2="367.6" class="thin" />
+<line x1="110.0" y1="346.6" x2="110.0" y2="367.6" class="hair" />
+<line x1="289.6" y1="375.6" x2="297.6" y2="367.6" class="thin" />
+<line x1="293.6" y1="346.6" x2="293.6" y2="367.6" class="hair" />
+<text x="201.8" y="368.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">5400</text>
+<line x1="88.0" y1="89.0" x2="88.0" y2="352.6" class="dim" />
+<line x1="84.0" y1="99.0" x2="92.0" y2="91.0" class="thin" />
+<line x1="110.0" y1="95.0" x2="92.0" y2="95.0" class="hair" />
+<line x1="84.0" y1="350.6" x2="92.0" y2="342.6" class="thin" />
+<line x1="110.0" y1="346.6" x2="92.0" y2="346.6" class="hair" />
+<text x="85.0" y="220.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 85.0 220.8)">7400</text>
+<text x="70.0" y="383.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Шаг 2: + модуль 2, 200 гол.</text>
+<rect x="110.0" y="395.0" width="81.6" height="251.6" class="boxg" />
+<text x="150.8" y="520.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">Отсек</text>
+<text x="150.8" y="532.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">+8 °C</text>
+<rect x="191.6" y="442.6" width="102.0" height="204.0" class="stage1" />
+<rect x="191.6" y="395.0" width="102.0" height="47.6" class="box" />
+<text x="242.6" y="544.6" font-size="14" text-anchor="middle" font-weight="bold" class="txt">М1</text>
+<text x="242.6" y="559.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">100 гол.</text>
+<rect x="293.6" y="442.6" width="102.0" height="204.0" class="stage2" />
+<rect x="293.6" y="395.0" width="102.0" height="47.6" class="box" />
+<text x="344.6" y="544.6" font-size="14" text-anchor="middle" font-weight="bold" class="txt">М2</text>
+<text x="344.6" y="559.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">100 гол.</text>
+<text x="293.6" y="422.8" font-size="9" text-anchor="middle" font-weight="normal" class="txt">коридор 1,4 м</text>
+<line x1="395.6" y1="391.0" x2="395.6" y2="650.6" class="thick" stroke="#c62828" stroke-width="4"/>
+<text x="403.6" y="415.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">временный торец</text>
+<text x="403.6" y="428.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">(обшивка-комплект</text>
+<text x="403.6" y="441.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">переносится)</text>
+<rect x="395.6" y="395.0" width="204.0" height="251.6" class="dash" />
+<text x="497.6" y="636.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">резерв площадки</text>
+<line x1="104.0" y1="671.6" x2="401.6" y2="671.6" class="dim" />
+<line x1="106.0" y1="675.6" x2="114.0" y2="667.6" class="thin" />
+<line x1="110.0" y1="646.6" x2="110.0" y2="667.6" class="hair" />
+<line x1="391.6" y1="675.6" x2="399.6" y2="667.6" class="thin" />
+<line x1="395.6" y1="646.6" x2="395.6" y2="667.6" class="hair" />
+<text x="252.8" y="668.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">8400</text>
+<line x1="88.0" y1="389.0" x2="88.0" y2="652.6" class="dim" />
+<line x1="84.0" y1="399.0" x2="92.0" y2="391.0" class="thin" />
+<line x1="110.0" y1="395.0" x2="92.0" y2="395.0" class="hair" />
+<line x1="84.0" y1="650.6" x2="92.0" y2="642.6" class="thin" />
+<line x1="110.0" y1="646.6" x2="92.0" y2="646.6" class="hair" />
+<text x="85.0" y="520.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 85.0 520.8)">7400</text>
+<text x="70.0" y="683.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Шаг 4: + модули 3, 4, 400 гол.</text>
+<rect x="110.0" y="695.0" width="81.6" height="251.6" class="boxg" />
+<text x="150.8" y="820.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">Отсек</text>
+<text x="150.8" y="832.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt">+8 °C</text>
+<rect x="191.6" y="742.6" width="102.0" height="204.0" class="stage1" />
+<rect x="191.6" y="695.0" width="102.0" height="47.6" class="box" />
+<text x="242.6" y="844.6" font-size="14" text-anchor="middle" font-weight="bold" class="txt">М1</text>
+<text x="242.6" y="859.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">100 гол.</text>
+<rect x="293.6" y="742.6" width="102.0" height="204.0" class="stage2" />
+<rect x="293.6" y="695.0" width="102.0" height="47.6" class="box" />
+<text x="344.6" y="844.6" font-size="14" text-anchor="middle" font-weight="bold" class="txt">М2</text>
+<text x="344.6" y="859.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">100 гол.</text>
+<rect x="395.6" y="742.6" width="102.0" height="204.0" class="stage4" />
+<rect x="395.6" y="695.0" width="102.0" height="47.6" class="box" />
+<text x="446.6" y="844.6" font-size="14" text-anchor="middle" font-weight="bold" class="txt">М3</text>
+<text x="446.6" y="859.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">100 гол.</text>
+<rect x="497.6" y="742.6" width="102.0" height="204.0" class="stage4" />
+<rect x="497.6" y="695.0" width="102.0" height="47.6" class="box" />
+<text x="548.6" y="844.6" font-size="14" text-anchor="middle" font-weight="bold" class="txt">М4</text>
+<text x="548.6" y="859.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">100 гол.</text>
+<text x="395.6" y="722.8" font-size="9" text-anchor="middle" font-weight="normal" class="txt">коридор 1,4 м</text>
+<line x1="599.6" y1="691.0" x2="599.6" y2="950.6" class="thick" stroke="#c62828" stroke-width="4"/>
+<text x="607.6" y="715.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">временный торец</text>
+<text x="607.6" y="728.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">(обшивка-комплект</text>
+<text x="607.6" y="741.0" font-size="10" text-anchor="start" font-weight="normal" class="txt">переносится)</text>
+<line x1="104.0" y1="971.6" x2="605.6" y2="971.6" class="dim" />
+<line x1="106.0" y1="975.6" x2="114.0" y2="967.6" class="thin" />
+<line x1="110.0" y1="946.6" x2="110.0" y2="967.6" class="hair" />
+<line x1="595.6" y1="975.6" x2="603.6" y2="967.6" class="thin" />
+<line x1="599.6" y1="946.6" x2="599.6" y2="967.6" class="hair" />
+<text x="354.8" y="968.6" font-size="10" text-anchor="middle" font-weight="normal" class="txt">14400</text>
+<line x1="88.0" y1="689.0" x2="88.0" y2="952.6" class="dim" />
+<line x1="84.0" y1="699.0" x2="92.0" y2="691.0" class="thin" />
+<line x1="110.0" y1="695.0" x2="92.0" y2="695.0" class="hair" />
+<line x1="84.0" y1="950.6" x2="92.0" y2="942.6" class="thin" />
+<line x1="110.0" y1="946.6" x2="92.0" y2="946.6" class="hair" />
+<text x="85.0" y="820.8" font-size="10" text-anchor="middle" font-weight="normal" class="txt" transform="rotate(-90 85.0 820.8)">7400</text>
+<text x="760.0" y="110.0" font-size="14" text-anchor="start" font-weight="bold" class="txt">Принцип модульности</text>
+<text x="760.0" y="135.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Блок растёт на восток шагом 3,0 м. Отсек (вход, санпропускник, щит, яйцесклад) строится один раз.</text>
+<text x="760.0" y="151.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Интерфейсы модуля: коридор 1,4 м (продолжение), магистраль воды ПП 20 под потолком птичника,</text>
+<text x="760.0" y="167.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">кабельный лоток в коридоре, шина RS-485 (шлейф), линия 230 В от щита ЩР-1 по 3 группы на модуль.</text>
+<text x="760.0" y="183.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Временная торцевая стена — это несущая поперечная стена будущего модуля: под ней сразу 6 свай 108.</text>
+<text x="760.0" y="199.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">При расширении снимают наружную обшивку торца (комплект: мембрана, рейка, 50 мм минваты, профлист)</text>
+<text x="760.0" y="215.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">и переносят на новый торец. Птица в соседнем модуле остаётся за глухой утеплённой стеной.</text>
+<text x="760.0" y="231.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Стройплощадка нового модуля отделяется от действующего коридора временной плёночной перегородкой.</text>
+<text x="760.0" y="270.0" font-size="14" text-anchor="start" font-weight="bold" class="txt">Размещение на участке (ориентиры, сверить с ПЗЗ)</text>
+<text x="760.0" y="295.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Длинная сторона — запад–восток, птичники обращены на юг (вентиляторы и приток — южная стена),</text>
+<text x="760.0" y="311.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">коридор и низкий свес кровли — на север (снег сходит на северную сторону, вход с запада).</text>
+<text x="760.0" y="327.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">До границы соседнего участка — не менее 4 м (ориентир из СП 53.13330.2019, для ЛПХ/ИЖС действуют ПЗЗ).</text>
+<text x="760.0" y="343.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">До колодца/скважины питьевой воды — компостная площадка не ближе 20 м (оценка, сверить с СанПиН 2.1.3684-21).</text>
+<text x="760.0" y="359.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Резерв площадки на восток: 12,0 м под модули 2–4 + 3 м проезд. Общий габарит при 4 модулях 14,4 × 7,4 м.</text>
+<text x="760.0" y="375.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Ввод: кабель ВБбШв 5×6 в траншее 0,7 м и вода ПЭ Ø32 в траншее ≥1,8 м от дома (принято по 40 м).</text>
+<text x="760.0" y="391.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Компостная площадка 6 м² (2 секции под навесом) — с подветренной стороны, ≥ 15 м от жилья.</text>
+<text x="760.0" y="407.0" font-size="11" text-anchor="start" font-weight="normal" class="txt">Площадка у западного входа: тамбур, дезбарьер; генератор с АВР в укрытии в 2 м от стены, выхлоп от двери.</text>
+<text x="760.0" y="435.0" font-size="13" text-anchor="start" font-weight="bold" class="txt">Схема участка (пример, М условный)</text>
+<rect x="780.0" y="450.0" width="644.0" height="420.0" class="dash" />
+<text x="785.0" y="464.0" font-size="9" text-anchor="start" font-weight="normal" class="txt">граница участка (пример)</text>
+<rect x="830.0" y="576.0" width="140.0" height="126.0" class="boxg" />
+<text x="900.0" y="639.0" font-size="10" text-anchor="middle" font-weight="normal" class="txt">Жилой дом</text>
+<text x="900.0" y="652.0" font-size="9" text-anchor="middle" font-weight="normal" class="txt">щит, вода</text>
+<rect x="1138.0" y="534.0" width="75.6" height="103.6" class="stage1" />
+<rect x="1213.6" y="534.0" width="126.0" height="103.6" class="dash" />
+<text x="1140.0" y="530.0" font-size="9" text-anchor="start" font-weight="normal" class="txt">курятник шаг 1 → 4</text>
+<polyline points="970.0,618.0 1131.0,618.0 1131.0,548.0 1138.0,548.0" class="thin" fill="none" stroke="#c62828" stroke-dasharray="5 3"/>
+<text x="984.0" y="614.0" font-size="9" text-anchor="start" font-weight="normal" class="txt">кабель + вода (в смете 40 м)</text>
+<rect x="1306.0" y="730.0" width="42.0" height="28.0" class="box" />
+<text x="1327.0" y="770.0" font-size="9" text-anchor="middle" font-weight="normal" class="txt">компост 6 м²</text>
+<path d="M800,842 l12,-10" class="thin" />
+<text x="790.0" y="868.0" font-size="9" text-anchor="start" font-weight="normal" class="txt">въезд (корм, вывоз помёта)</text>
+</svg>

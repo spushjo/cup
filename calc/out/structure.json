@@ -1,0 +1,187 @@
+{
+ "snow_district": "V",
+ "Sg_kPa": 2.5,
+ "purlin_50x200_step_1.0": {
+  "section": "50×200",
+  "span_m": 3.0,
+  "q_design_kN_m": 3.63,
+  "M_kNm": 4.09,
+  "sigma_MPa": 12.3,
+  "R_MPa": 11.7,
+  "util_strength": 1.05,
+  "deflection_mm": 8.3,
+  "deflection_limit_mm": 15.0,
+  "ok": false
+ },
+ "purlin_50x200_step_0.8": {
+  "section": "50×200",
+  "span_m": 3.0,
+  "q_design_kN_m": 2.91,
+  "M_kNm": 3.27,
+  "sigma_MPa": 9.8,
+  "R_MPa": 11.7,
+  "util_strength": 0.84,
+  "deflection_mm": 6.6,
+  "deflection_limit_mm": 15.0,
+  "ok": true
+ },
+ "ceiling_joist_50x150_step_0.6": {
+  "section": "50×150",
+  "span_m": 3.0,
+  "q_design_kN_m": 0.64,
+  "M_kNm": 0.72,
+  "sigma_MPa": 3.8,
+  "R_MPa": 11.7,
+  "util_strength": 0.33,
+  "deflection_mm": 4.0,
+  "deflection_limit_mm": 12.0,
+  "ok": true
+ },
+ "floor_joist_50x200_slats_step_0.6": {
+  "section": "50×200",
+  "span_m": 3.0,
+  "q_design_kN_m": 3.14,
+  "M_kNm": 3.54,
+  "sigma_MPa": 10.6,
+  "R_MPa": 11.7,
+  "util_strength": 0.91,
+  "deflection_mm": 8.9,
+  "deflection_limit_mm": 12.0,
+  "ok": true
+ },
+ "floor_joist_50x200_slats_step_0.4": {
+  "section": "50×200",
+  "span_m": 3.0,
+  "q_design_kN_m": 2.1,
+  "M_kNm": 2.36,
+  "sigma_MPa": 7.1,
+  "R_MPa": 11.7,
+  "util_strength": 0.6,
+  "deflection_mm": 6.0,
+  "deflection_limit_mm": 12.0,
+  "ok": true
+ },
+ "floor_joist_50x200_litter_step_0.6": {
+  "section": "50×200",
+  "span_m": 3.0,
+  "q_design_kN_m": 1.67,
+  "M_kNm": 1.88,
+  "sigma_MPa": 5.6,
+  "R_MPa": 11.7,
+  "util_strength": 0.48,
+  "deflection_mm": 4.5,
+  "deflection_limit_mm": 12.0,
+  "ok": true
+ },
+ "pile_axis_if_4_piles_kN": 64.2,
+ "cross_wall_pile_lines_y": [
+  0.0,
+  1.4,
+  2.9,
+  4.4,
+  5.9,
+  7.4
+ ],
+ "cross_wall_total_kN": 129.3,
+ "pile_axis_max_kN": 41.1,
+ "pile_mid_y4.4_kN": 19.5,
+ "pile_capacity_kN_estimate": {
+  "89 (лопасть 250)": [
+   25.0,
+   35.0
+  ],
+  "108 (лопасть 300)": [
+   40.0,
+   60.0
+  ]
+ },
+ "frost_heave_mid_pile": {
+  "суглинок; без мер; Ø89": {
+   "d_f_m": 1.49,
+   "F_heave_kN": 45.8,
+   "resist_kN": 16.2,
+   "ok": false,
+   "blade_below_df_m": 1.01
+  },
+  "суглинок; без мер; Ø108": {
+   "d_f_m": 1.49,
+   "F_heave_kN": 55.6,
+   "resist_kN": 24.8,
+   "ok": false,
+   "blade_below_df_m": 1.01
+  },
+  "суглинок; обойма; Ø89": {
+   "d_f_m": 1.49,
+   "F_heave_kN": 22.9,
+   "resist_kN": 16.2,
+   "ok": false,
+   "blade_below_df_m": 1.01
+  },
+  "суглинок; обойма; Ø108": {
+   "d_f_m": 1.49,
+   "F_heave_kN": 27.8,
+   "resist_kN": 24.8,
+   "ok": false,
+   "blade_below_df_m": 1.01
+  },
+  "суглинок; обойма + XPS; Ø89": {
+   "d_f_m": 0.74,
+   "F_heave_kN": 11.5,
+   "resist_kN": 16.2,
+   "ok": true,
+   "blade_below_df_m": 1.75
+  },
+  "суглинок; обойма + XPS; Ø108": {
+   "d_f_m": 0.74,
+   "F_heave_kN": 13.9,
+   "resist_kN": 24.8,
+   "ok": true,
+   "blade_below_df_m": 1.75
+  },
+  "супесь, песок мелкий; без мер; Ø89": {
+   "d_f_m": 1.81,
+   "F_heave_kN": 55.7,
+   "resist_kN": 16.2,
+   "ok": false,
+   "blade_below_df_m": 0.69
+  },
+  "супесь, песок мелкий; без мер; Ø108": {
+   "d_f_m": 1.81,
+   "F_heave_kN": 67.6,
+   "resist_kN": 24.8,
+   "ok": false,
+   "blade_below_df_m": 0.69
+  },
+  "супесь, песок мелкий; обойма; Ø89": {
+   "d_f_m": 1.81,
+   "F_heave_kN": 27.8,
+   "resist_kN": 16.2,
+   "ok": false,
+   "blade_below_df_m": 0.69
+  },
+  "супесь, песок мелкий; обойма; Ø108": {
+   "d_f_m": 1.81,
+   "F_heave_kN": 33.8,
+   "resist_kN": 24.8,
+   "ok": false,
+   "blade_below_df_m": 0.69
+  },
+  "супесь, песок мелкий; обойма + XPS; Ø89": {
+   "d_f_m": 0.91,
+   "F_heave_kN": 13.9,
+   "resist_kN": 16.2,
+   "ok": true,
+   "blade_below_df_m": 1.59
+  },
+  "супесь, песок мелкий; обойма + XPS; Ø108": {
+   "d_f_m": 0.91,
+   "F_heave_kN": 16.9,
+   "resist_kN": 24.8,
+   "ok": true,
+   "blade_below_df_m": 1.59
+  }
+ },
+ "pile_required_capacity_kN": 57.6,
+ "pile_length_m": 3.0,
+ "pile_decision": "под несущими поперечными стенами (оси 2, 3, 4…) — 6 свай 108 с лопастью 300 по линиям y = 0; 1,4; 2,9; 4,4; 5,9; 7,4 и сдвоенная балка 2×50×200; западный торец (ось 1) — 6 свай 89; промежуточные ряды — 4 сваи 89 с лопастью 250; длина всех свай 3,0 м; в зоне промерзания противопучинная обойма; при пучинистом грунте — XPS 50 мм по грунту под зданием и 1,0 м за периметр (в песках не нужно)"
+}
